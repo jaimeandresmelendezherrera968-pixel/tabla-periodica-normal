@@ -1,0 +1,160 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  margin: 20px;
+  text-align: center;
+  background-image:url(../img/8f85b12c-5759-4e85-98ab-8a3fa5b84f85.jpg)
+}
+
+
+
+
+
+
+
+
+
+
+
+.tabla-periodica {
+  display: grid;
+  grid-template-columns: repeat(20, 60px);
+  grid-auto-rows: 80px;
+  gap: 5px;
+  justify-content: center;
+}
+
+.elemento {
+  border: 2px solid #555;
+  border-radius: 6px;
+  padding: 4px;
+  font-size: 12px;
+  background: #eee;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.elemento .numero {
+  font-size: 10px;
+  text-align: left;
+}
+
+.elemento .simbolo {
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.elemento .masa {
+  font-size: 10px;
+  text-align: right;
+}
+
+.elemento .nombre {
+  font-size: 9px;
+  text-align: center;
+}
+
+
+
+
+
+
+
+/* Colores por tipo */
+.nometales { background: #762fa5; }
+.gasesnobles { background: #4f386d; }
+.halogenos { background: #4b6f97; }
+.metaloides { background: #4cff34; }
+.alkali { background: #ee4400; }
+.alcalinoterreos { background: #e21235; }
+.metales { background: #0fe3ff; }
+.otrosmetales { background: #0e8a0e; }
+.Actinidos { background: #f147d5; }
+
+ .lantanoides {
+  background-color: #7f929c; /* naranja claro */
+  color: #000;
+}
+
+.actinidos {
+  background-color: #ec5bbc; /* coral */
+  color: #fff;
+}
+
+
+
+.periodo {
+  font-size: 10px;
+text-align: left;
+color: rgb(0, 0, 0);
+}
+.grupo {
+  font-size: 10px;
+text-align: left;
+color: rgb(0, 0, 0);
+}
+.grupo1{
+   position: relative;
+  top: -40px;
+  font-size: 10px;
+text-align: left;
+color: rgb(10, 10, 10);
+}
+
+
+
+.titulo-down {
+  text-align: flex;
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-size: 30px;
+  position: center;
+  left: 40px;
+  top: 0; /* o ajusta según lo necesites */
+  font-style: normal;
+  padding-left: 0px;
+  color: white;
+  text-shadow: -4.5px -1px 0 #af0e1c, /*Borde Interno*/
+              1px -1px 0 #fab41d,
+              -4.5px 3.2px 0 #8B4513,
+              1px  3.2px 0 #8B4513,
+
+              -7.8px -2px 0 #c0146a, /*Johan me lo mama externo*/
+              4px -2px 0 #FF7926,
+              -7.8px  6px 0 #FF7926,
+              1px  6.49px 0 #21f0d4;
+}
+
+.titulo-down2 {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-size: 30px;
+  position: center;
+  left: 40px;
+  top: 0; /* o ajusta según lo necesites */
+  font-style: normal;
+  padding-left: 0px;
+  color: rgb(168, 31, 31);
+  text-shadow: -4.5px -1px 0 #0a6cff, /*Borde Interno*/
+              1px -1px 0 #0a6cff,
+              -4.5px 3.2px 0 #0a6cff,
+              1px  3.2px 0 #0a6cff,
+
+              -7.8px -2px 0 #47b5ff, 
+              4px -2px 0 #47b5ff,
+              -7.8px  6px 0 #47b5ff,
+              1px  6.49px 0 #47b5ff;
+}
+
+
+
+.imagen {
+  position: absolute;
+  margin-top: -105px;
+  margin-left: -31'px;
+    
+}
