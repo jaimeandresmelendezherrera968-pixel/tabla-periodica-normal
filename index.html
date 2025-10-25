@@ -3,1215 +3,2996 @@
 <head>
   <meta charset="UTF-8">
   <title>Tabla Periódica Completa</title>
-  <link rel="stylesheet" href="css/estilos.css" />
-</head>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/estilos.css">
+  </head>
 <body>
 
-<h1 class="titulo-down">TABLA PERIÓDICA DE LOS ELEMENTOS</h1>
-<h2 class="titulo-down2">━━━━━━ACTUALIZADA━━━━━━</h2>
+  <h1 class="titulo-down">TABLA PERIÓDICA DE LOS ELEMENTOS</h1>
+  
+  <h2 class="titulo-down2">━━━━━━ACTUALIZADA━━━━━━</h2>
 
+  <div class="tabla-periodica">
 
-<div class="tabla-periodica">
-
-    <!-- ====== PERIODO 1 ====== -->
-    <div class="elemento nometales" style="grid-column: 1; grid-row: 1;">
+    <div class="elemento nometales" data-bs-toggle="modal" data-bs-target="#modalH" style="grid-column: 1; grid-row: 1;">
       <div class="numero">1</div>
       <div class="simbolo">H</div>
       <div class="masa">1.008</div>
       <div class="nombre">Hidrógeno</div>
     </div>
   
+    <!-- Modal Hidrógeno -->
+  <div class="modal fade" id="modalH" tabindex="-1" aria-labelledby="modalHLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title" id="modalHLabel">Hidrógeno (H)</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p><strong>Número atómico:</strong> 1</p>
+          <p><strong>Masa atómica:</strong> 1.008 u</p>
+          <p><strong>Tipo:</strong> No metal</p>
+          <p>El hidrógeno es el elemento más ligero y abundante en el universo. Se utiliza como combustible y en
+            reacciones químicas industriales.</p>
+        </div>
+      </div>
+    </div>
+  </div>
 
-    <div class="elemento gasesnobles" style="grid-column: 18; grid-row: 1;">
+
+    <div class="elemento gasesnobles" data-bs-toggle="modal" data-bs-target="#modalHe" style="grid-column: 18; grid-row: 1;">
       <div class="numero">2</div>
       <div class="simbolo">He</div>
       <div class="masa">4.0026</div>
       <div class="nombre">Helio</div>
     </div>
 
-    <!-- ====== PERIODO 2 ====== -->
-    <div class="elemento alkali" style="grid-column: 1; grid-row: 2;">
+     <div class="modal fade" id="modalHe" tabindex="-1" aria-labelledby="modalHeLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalHeLabel">Helio (He)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 2</p>
+        <p><strong>Masa atómica:</strong> 4.0026 u</p>
+        <p><strong>Tipo:</strong> Gas noble</p>
+        <p>El helio es un gas noble incoloro, inodoro y no reactivo. Se utiliza en globos, en refrigeración criogénica y como gas protector en soldadura.</p>
+      </div>
+    </div>
+  </div>
+</div>
+ 
+
+<div class="elemento alkali "data-bs-toggle="modal" data-bs-target="#modalLi" style="grid-column: 1; grid-row: 2;">
       <div class="numero">3</div>
       <div class="simbolo">Li</div>
       <div class="masa">6.94</div>
       <div class="nombre">Litio</div>
     </div>
 
-    <div class="elemento alcalinoterreos" style="grid-column: 2; grid-row: 2;">
+     <div class="modal fade" id="modalLi" tabindex="-1" aria-labelledby="modalLiLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalLiLabel">Litio (Li)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 3</p>
+        <p><strong>Masa atómica:</strong> 6.94 u</p>
+        <p><strong>Tipo:</strong> Metal alcalino</p>
+        <p>El litio es un metal alcalino suave y plateado. Se utiliza en baterías recargables y en la fabricación de aleaciones ligeras.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <div class="elemento alcalinoterreos" data-bs-toggle="modal" data-bs-target="#modalBe" style="grid-column: 2; grid-row: 2;">
       <div class="numero">4</div>
       <div class="simbolo">Be</div>
-      <div class="masa">9.01</div>
+      <div class="masa">9.0122</div>
       <div class="nombre">Berilio</div>
     </div>
 
-    <div class="elemento metaloides" style="grid-column: 13; grid-row: 2;">
+    <div class="modal fade" id="modalBe" tabindex="-1" aria-labelledby="modalBeLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalBeLabel">Berilio (Be)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 4</p>
+        <p><strong>Masa atómica:</strong> 9.0122 u</p>
+        <p><strong>Tipo:</strong> Metal alcalinotérreo</p>
+        <p>El berilio es un metal alcalinotérreo ligero y duro. Se utiliza en aleaciones y en la fabricación de componentes electrónicos.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <div class="elemento metaloides" data-bs-toggle="modal" data-bs-target="#modalBoro" style="grid-column: 13; grid-row: 2;">
       <div class="numero">5</div>
       <div class="simbolo">B</div>
-      <div class="masa">10.81</div>
+      <div class="masa">10.811</div>
       <div class="nombre">Boro</div>
     </div>
+      <div class="modal fade" id="modalBoro" tabindex="-1" aria-labelledby="modalBoroLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalBoroLabel">Boro (B)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 5</p>
+        <p><strong>Masa atómica:</strong> 10.811 u</p>
+        <p><strong>Tipo:</strong> Metaloide</p>
+        <p>El boro es un metaloide que se utiliza en la fabricación de vidrio y cerámica, así como en productos químicos.</p>
+      </div>
+    </div>
+  </div>
+</div>
 
-    <div class="elemento nometales" style="grid-column: 14; grid-row: 2;">
+<div class="elemento nometales" data-bs-toggle="modal" data-bs-target="#modalC" style="grid-column: 14; grid-row: 2;">
       <div class="numero">6</div>
       <div class="simbolo">C</div>
-      <div class="masa">12.01</div>
+      <div class="masa">12.011</div>
       <div class="nombre">Carbono</div>
     </div>
 
-    <div class="elemento nometales" style="grid-column: 15; grid-row: 2;">
+     <div class="modal fade" id="modalC" tabindex="-1" aria-labelledby="modalCLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalCLabel">Carbono (C)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 6</p>
+        <p><strong>Masa atómica:</strong> 12.011 u</p>
+        <p><strong>Tipo:</strong> No metal</p>
+        <p>El carbono es un elemento esencial para la vida. Se encuentra en todos los compuestos orgánicos y es la base de la química orgánica.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento nometales" data-bs-toggle="modal" data-bs-target="#modalN" style="grid-column: 15; grid-row: 2;">
       <div class="numero">7</div>
       <div class="simbolo">N</div>
-      <div class="masa">14.01</div>
+      <div class="masa">14.007</div>
       <div class="nombre">Nitrógeno</div>
     </div>
 
-    <div class="elemento nometales" style="grid-column: 16; grid-row: 2;">
+    <div class="modal fade" id="modalN" tabindex="-1" aria-labelledby="modalNLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalNLabel">Nitrógeno (N)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 7</p>
+        <p><strong>Masa atómica:</strong> 14.007 u</p>
+        <p><strong>Tipo:</strong> No metal</p>
+        <p>El nitrógeno es un gas incoloro e inodoro que constituye aproximadamente el 78% de la atmósfera terrestre. Es esencial para la vida y se utiliza en la fabricación de fertilizantes.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento nometales" data-bs-toggle="modal" data-bs-target="#modalO" style="grid-column: 16; grid-row: 2;">
       <div class="numero">8</div>
       <div class="simbolo">O</div>
-      <div class="masa">16.00</div>
+      <div class="masa">15.999</div>
       <div class="nombre">Oxígeno</div>
     </div>
 
-    <div class="elemento halogenos" style="grid-column: 17; grid-row: 2;">
+     <div class="modal fade" id="modalO" tabindex="-1" aria-labelledby="modalOLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalOLabel">Oxígeno (O)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 8</p>
+        <p><strong>Masa atómica:</strong> 15.999 u</p>
+        <p><strong>Tipo:</strong> No metal</p>
+        <p>El oxígeno es un gas esencial para la respiración de la mayoría de los seres vivos. Constituye aproximadamente el 21% de la atmósfera terrestre y es vital para la combustión.</p>
+      </div>
+    </div>
+  </div>
+     </div>
+
+  <div class="elemento halogenos" data-bs-toggle="modal" data-bs-target="#modalF" style="grid-column: 17; grid-row: 2;">
       <div class="numero">9</div>
       <div class="simbolo">F</div>
-      <div class="masa">19.00</div>
+      <div class="masa">18.998</div>
       <div class="nombre">Flúor</div>
     </div>
 
-    <div class="elemento gasesnobles" style="grid-column: 18; grid-row: 2;">
+     <div class="modal fade" id="modalF" tabindex="-1" aria-labelledby="modalFLabel" aria-hidden="true">  
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalFLabel">Flúor (F)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 9</p>
+        <p><strong>Masa atómica:</strong> 18.998 u</p>
+        <p><strong>Tipo:</strong> No metal</p>
+        <p>El flúor es un gas amarillo pálido, altamente reactivo y tóxico. Es el elemento más electronegativo y se utiliza en la fabricación de productos químicos, como el teflón.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+  <div class="elemento gasesnobles" data-bs-toggle="modal" data-bs-target="#modalNe" style="grid-column: 18; grid-row: 2;">
       <div class="numero">10</div>
       <div class="simbolo">Ne</div>
-      <div class="masa">20.18</div>
+      <div class="masa">20.180</div>
       <div class="nombre">Neón</div>
     </div>
 
-    <!-- ====== PERIODO 3 ====== -->
-    <div class="elemento alkali" style="grid-column: 1; grid-row: 3;">
+    <div class="modal fade" id="modalNe" tabindex="-1" aria-labelledby="modalNeLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalNeLabel">Neón (Ne)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 10</p>
+        <p><strong>Masa atómica:</strong> 20.180 u</p>
+        <p><strong>Tipo:</strong> Gas noble</p>
+        <p>El neón es un gas incoloro, inodoro e insípido que se encuentra en pequeñas cantidades en la atmósfera. Se utiliza en luces de neón y en aplicaciones de señalización.</p>
+      </div>
+    </div>
+  </div>  
+    </div>
+
+<div class="elemento alkali" data-bs-toggle="modal" data-bs-target="#modalNa" style="grid-column: 1; grid-row: 3;">
       <div class="numero">11</div>
       <div class="simbolo">Na</div>
-      <div class="masa">22.99</div>
+      <div class="masa">22.990</div>
       <div class="nombre">Sodio</div>
     </div>
 
-    <div class="elemento alcalinoterreos" style="grid-column: 2; grid-row: 3;">
+     <div class="modal fade" id="modalNa" tabindex="-1" aria-labelledby="modalNaLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalNaLabel">Sodio (Na)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 11</p>
+        <p><strong>Masa atómica:</strong> 22.990 u</p>
+        <p><strong>Tipo:</strong> Metal alcalino</p>
+        <p>El sodio es un metal alcalino blando y reactivo que se encuentra comúnmente en la sal de mesa (cloruro de sodio). Se utiliza en la fabricación de productos químicos y en la industria alimentaria.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento alcalinoterreos" data-bs-toggle="modal" data-bs-target="#modalMg" style="grid-column: 2; grid-row: 3;">
       <div class="numero">12</div>
       <div class="simbolo">Mg</div>
-      <div class="masa">24.31</div>
+      <div class="masa">24.305</div>
       <div class="nombre">Magnesio</div>
     </div>
 
-    <div class="elemento otrosmetales" style="grid-column: 13; grid-row: 3;">
+     <div class="modal fade" id="modalMg" tabindex="-1" aria-labelledby="modalMgLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalMgLabel">Magnesio (Mg)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 12</p>
+        <p><strong>Masa atómica:</strong> 24.305 u</p>
+        <p><strong>Tipo:</strong> Metal alcalinotérreo</p>
+        <p>El magnesio es un metal ligero y resistente que se utiliza en aleaciones, en la fabricación de productos electrónicos y en la industria aeroespacial.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento otrosmetales" data-bs-toggle="modal" data-bs-target="#modalAl" style="grid-column: 13; grid-row: 3;">
       <div class="numero">13</div>
       <div class="simbolo">Al</div>
-      <div class="masa">26.98</div>
+      <div class="masa">26.982</div>
       <div class="nombre">Aluminio</div>
     </div>
 
-    <div class="elemento metaloides" style="grid-column: 14; grid-row: 3;">
+     <div class="modal fade" id="modalAl" tabindex="-1" aria-labelledby="modalAlLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalAlLabel">Aluminio (Al)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 13</p>
+        <p><strong>Masa atómica:</strong> 26.982 u</p>
+        <p><strong>Tipo:</strong> Metal</p>
+        <p>El aluminio es un metal ligero, resistente a la corrosión y abundante en la corteza terrestre. Se utiliza en envases, construcción y transporte.</p>       
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento metaloides" data-bs-toggle="modal" data-bs-target="#modalSi" style="grid-column: 14; grid-row: 3;">
       <div class="numero">14</div>
       <div class="simbolo">Si</div>
-      <div class="masa">28.09</div>
+      <div class="masa">28.085</div>
       <div class="nombre">Silicio</div>
     </div>
 
-    <div class="elemento nometales" style="grid-column: 15; grid-row: 3;">
+     <div class="modal fade" id="modalSi" tabindex="-1" aria-labelledby="modalSiLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalSiLabel">Silicio (Si)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 14</p>
+        <p><strong>Masa atómica:</strong> 28.085 u</p>
+        <p><strong>Tipo:</strong> Metaloide</p>
+        <p>El silicio es un metaloide que se utiliza ampliamente en la industria electrónica para fabricar semiconductores y en la producción de vidrio y cemento.</p>
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento nometales" data-bs-toggle="modal" data-bs-target="#modalP" style="grid-column: 15; grid-row: 3;">
       <div class="numero">15</div>
       <div class="simbolo">P</div>
-      <div class="masa">30.97</div>
+      <div class="masa">30.974</div>
       <div class="nombre">Fósforo</div>
     </div>
 
-    <div class="elemento nometales" style="grid-column: 16; grid-row: 3;">
+     <div class="modal fade" id="modalP" tabindex="-1" aria-labelledby="modalPLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalPLabel">Fósforo (P)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 15</p>
+        <p><strong>Masa atómica:</strong> 30.974 u</p>
+        <p><strong>Tipo:</strong> No metal</p>
+        <p>El fósforo es un no metal esencial para la vida, presente en el ADN y en los huesos. Se utiliza en fertilizantes y productos químicos industriales.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="elemento nometales" data-bs-toggle="modal" data-bs-target="#modalS" style="grid-column: 16; grid-row: 3;">
       <div class="numero">16</div>
       <div class="simbolo">S</div>
       <div class="masa">32.06</div>
       <div class="nombre">Azufre</div>
     </div>
 
-    <div class="elemento halogenos" style="grid-column: 17; grid-row: 3;">
+     <div class="modal fade" id="modalS" tabindex="-1" aria-labelledby="modalSLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalSLabel">Azufre (S)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 16</p>
+        <p><strong>Masa atómica:</strong> 32.06 u</p>
+        <p><strong>Tipo:</strong> No metal</p>
+        <p>El azufre es un no metal amarillo que se encuentra en la naturaleza en forma de depósitos minerales. Se utiliza en la fabricación de ácido sulfúrico y en productos farmacéuticos.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento halogenos" data-bs-toggle="modal" data-bs-target="#modalCl" style="grid-column: 17; grid-row: 3;">
       <div class="numero">17</div>
       <div class="simbolo">Cl</div>
       <div class="masa">35.45</div>
       <div class="nombre">Cloro</div>
     </div>
 
-    <div class="elemento gasesnobles" style="grid-column: 18; grid-row: 3;">
+     <div class="modal fade" id="modalCl" tabindex="-1" aria-labelledby="modalClLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalClLabel">Cloro (Cl)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 17</p>
+        <p><strong>Masa atómica:</strong> 35.45 u</p>
+        <p><strong>Tipo:</strong> No metal</p>
+        <p>El cloro es un gas amarillo verdoso, altamente reactivo y tóxico. Se utiliza en la desinfección del agua y en la fabricación de productos químicos.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento gasesnobles" data-bs-toggle="modal" data-bs-target="#modalAr" style="grid-column: 18; grid-row: 3;">
       <div class="numero">18</div>
       <div class="simbolo">Ar</div>
-      <div class="masa">39.95</div>
+      <div class="masa">39.948</div>
       <div class="nombre">Argón</div>
     </div>
 
-    <!-- ====== PERIODO 4 ====== -->
-    <div class="elemento alkali" style="grid-column: 1; grid-row: 4;">
+    <div class="modal fade" id="modalAr" tabindex="-1" aria-labelledby="modalArLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalArLabel">Argón (Ar)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 18</p>
+        <p><strong>Masa atómica:</strong> 39.948 u</p>
+        <p><strong>Tipo:</strong> Gas noble</p>
+        <p>El argón es un gas incoloro, inodoro e insípido que constituye aproximadamente el 0.93% de la atmósfera terrestre. Se utiliza en iluminación y en soldadura como gas protector.</p>  
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento alkali" data-bs-toggle="modal" data-bs-target="#modalK" style="grid-column: 1; grid-row: 4;">
       <div class="numero">19</div>
       <div class="simbolo">K</div>
-      <div class="masa">39.10</div>
+      <div class="masa">39.098</div>
       <div class="nombre">Potasio</div>
     </div>
 
-    <div class="elemento alcalinoterreos" style="grid-column: 2; grid-row: 4;">
+     <div class="modal fade" id="modalK" tabindex="-1" aria-labelledby="modalKLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalKLabel">Potasio (K)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 19</p>
+        <p><strong>Masa atómica:</strong> 39.098 u</p>
+        <p><strong>Tipo:</strong> Metal alcalino</p>
+        <p>El potasio es un metal alcalino blando y reactivo que es esencial para la función celular en los organismos vivos. Se utiliza en fertilizantes y productos químicos industriales.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento alcalinoterreos" data-bs-toggle="modal" data-bs-target="#modalCa" style="grid-column: 2; grid-row: 4;">
       <div class="numero">20</div>
       <div class="simbolo">Ca</div>
-      <div class="masa">40.08</div>
+      <div class="masa">40.078</div>
       <div class="nombre">Calcio</div>
     </div>
 
-    <div class="elemento metales" style="grid-column: 3; grid-row: 4;">
+     <div class="modal fade" id="modalCa" tabindex="-1" aria-labelledby="modalCaLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalCaLabel">Calcio (Ca)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 20</p>
+        <p><strong>Masa atómica:</strong> 40.078 u</p>
+        <p><strong>Tipo:</strong> Metal alcalinotérreo</p>
+        <p>El calcio es un metal alcalinotérreo que es esencial para la salud ósea en los organismos vivos. Se utiliza en la construcción, en la fabricación de cemento y en productos químicos.</p>
+      </div>        
+    </div>
+  </div>
+</div>
+
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalSc" style="grid-column: 3; grid-row: 4;">
       <div class="numero">21</div>
       <div class="simbolo">Sc</div>
-      <div class="masa">44.96</div>
+      <div class="masa">44.956</div>
       <div class="nombre">Escandio</div>
     </div>
 
-    <div class="elemento metales" style="grid-column: 4; grid-row: 4;">
+     <div class="modal fade" id="modalSc" tabindex="-1" aria-labelledby="modalScLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalScLabel">Escandio (Sc)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 21</p>
+        <p><strong>Masa atómica:</strong> 44.956 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El escandio es un metal de transición raro que se utiliza en aleaciones de alta resistencia y en la fabricación de componentes aeroespaciales.</p>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalTi" style="grid-column: 4; grid-row: 4;">
       <div class="numero">22</div>
       <div class="simbolo">Ti</div>
-      <div class="masa">47.87</div>
+      <div class="masa">47.867</div>
       <div class="nombre">Titanio</div>
     </div>
 
-    <div class="elemento metales" style="grid-column: 5; grid-row: 4;">
+     <div class="modal fade" id="modalTi" tabindex="-1" aria-labelledby="modalTiLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalTiLabel">Titanio (Ti)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 22</p>
+        <p><strong>Masa atómica:</strong> 47.867 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El titanio es un metal de transición fuerte, ligero y resistente a la corrosión. Se utiliza en la industria aeroespacial, médica y en aleaciones de alta resistencia.</p>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalV" style="grid-column: 5; grid-row: 4;">
       <div class="numero">23</div>
       <div class="simbolo">V</div>
-      <div class="masa">50.94</div>
+      <div class="masa">50.941</div>
       <div class="nombre">Vanadio</div>
     </div>
 
-    <div class="elemento metales" style="grid-column: 6; grid-row: 4;">
+     <div class="modal fade" id="modalV" tabindex="-1" aria-labelledby="modalVLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalVLabel">Vanadio (V)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 23</p>
+        <p><strong>Masa atómica:</strong> 50.941 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El vanadio es un metal de transición que se utiliza en aleaciones para mejorar la resistencia y dureza del acero. También se emplea en baterías de flujo redox.</p>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalCr" style="grid-column: 6; grid-row: 4;">
       <div class="numero">24</div>
       <div class="simbolo">Cr</div>
-      <div class="masa">52.00</div>
+      <div class="masa">51.996</div>
       <div class="nombre">Cromo</div>
     </div>
 
-    <div class="elemento metales" style="grid-column: 7; grid-row: 4;">
+     <div class="modal fade" id="modalCr" tabindex="-1" aria-labelledby="modalCrLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalCrLabel">Cromo (Cr)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 24</p>
+        <p><strong>Masa atómica:</strong> 51.996 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El cromo es un metal de transición duro y resistente a la corrosión. Se utiliza en la fabricación de acero inoxidable y en recubrimientos decorativos.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalMn" style="grid-column: 7; grid-row: 4;">
       <div class="numero">25</div>
       <div class="simbolo">Mn</div>
-      <div class="masa">54.94</div>
+      <div class="masa">54.938</div>
       <div class="nombre">Manganeso</div>
     </div>
 
-    <div class="elemento metales" style="grid-column: 8; grid-row: 4;">
+     <div class="modal fade" id="modalMn" tabindex="-1" aria-labelledby="modalMnLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalMnLabel">Manganeso (Mn)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 25</p>
+        <p><strong>Masa atómica:</strong> 54.938 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El manganeso es un metal de transición que se utiliza en aleaciones de acero para mejorar la dureza y resistencia. También es un nutriente esencial para los organismos vivos.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalFe" style="grid-column: 8; grid-row: 4;">
       <div class="numero">26</div>
       <div class="simbolo">Fe</div>
-      <div class="masa">55.85</div>
+      <div class="masa">55.845</div>
       <div class="nombre">Hierro</div>
     </div>
 
-    <div class="elemento metales" style="grid-column: 9; grid-row: 4;">
+     <div class="modal fade" id="modalFe" tabindex="-1" aria-labelledby="modalFeLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalFeLabel">Hierro (Fe)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 26</p>
+        <p><strong>Masa atómica:</strong> 55.845 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El hierro es un metal de transición abundante y esencial para la vida. Se utiliza en la fabricación de acero, en la construcción y en la producción de maquinaria.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalCo" style="grid-column: 9; grid-row: 4;">
       <div class="numero">27</div>
       <div class="simbolo">Co</div>
-      <div class="masa">58.93</div>
+      <div class="masa">58.933</div>
       <div class="nombre">Cobalto</div>
     </div>
 
-    <div class="elemento metales" style="grid-column: 10; grid-row: 4;">
+     <div class="modal fade" id="modalCo" tabindex="-1" aria-labelledby="modalCoLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalCoLabel">Cobalto (Co)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 27</p>
+        <p><strong>Masa atómica:</strong> 58.933 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El cobalto es un metal de transición duro y magnético que se utiliza en aleaciones, imanes y en la fabricación de baterías recargables.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalNi" style="grid-column: 10; grid-row: 4;">
       <div class="numero">28</div>
       <div class="simbolo">Ni</div>
-      <div class="masa">58.69</div>
+      <div class="masa">58.693</div>
       <div class="nombre">Níquel</div>
     </div>
 
-    <div class="elemento metales" style="grid-column: 11; grid-row: 4;">
+     <div class="modal fade" id="modalNi" tabindex="-1" aria-labelledby="modalNiLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalNiLabel">Níquel (Ni)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 28</p>
+        <p><strong>Masa atómica:</strong> 58.693 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El níquel es un metal de transición resistente a la corrosión que se utiliza en aleaciones, en la fabricación de monedas y en recubrimientos protectores.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalCu" style="grid-column: 11; grid-row: 4;">
       <div class="numero">29</div>
       <div class="simbolo">Cu</div>
-      <div class="masa">63.55</div>
+      <div class="masa">63.546</div>
       <div class="nombre">Cobre</div>
     </div>
 
-    <div class="elemento metales" style="grid-column: 12; grid-row: 4;">
+     <div class="modal fade" id="modalCu" tabindex="-1" aria-labelledby="modalCuLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalCuLabel">Cobre (Cu)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 29</p>
+        <p><strong>Masa atómica:</strong> 63.546 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El cobre es un metal de transición altamente conductor de electricidad y calor. Se utiliza en cables eléctricos, tuberías y en la fabricación de aleaciones como el bronce y el latón.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalZn" style="grid-column: 12; grid-row: 4;">
       <div class="numero">30</div>
       <div class="simbolo">Zn</div>
       <div class="masa">65.38</div>
       <div class="nombre">Zinc</div>
     </div>
 
-    <div class="elemento otrosmetales" style="grid-column: 13; grid-row: 4;">
-      <div class="numero">31</div>
-      <div class="simbolo">Ga</div>
-      <div class="masa">69.72</div>
-      <div class="nombre">Galio</div>
+     <div class="modal fade" id="modalZn" tabindex="-1" aria-labelledby="modalZnLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalZnLabel">Zinc (Zn)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 30</p>
+        <p><strong>Masa atómica:</strong> 65.38 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El zinc es un metal de transición que se utiliza para galvanizar otros metales y protegerlos contra la corrosión. También es un nutriente esencial para los organismos vivos.</p>
+      </div>
     </div>
+  </div>
+  </div>
 
-    <div class="elemento metaloides" style="grid-column: 14; grid-row: 4;">
-      <div class="numero">32</div>
-      <div class="simbolo">Ge</div>
-      <div class="masa">72.63</div>
-      <div class="nombre">Germanio</div>
+  <div class="elemento otrosmetales" data-bs-toggle="modal" data-bs-target="#modalGa" style="grid-column: 13; grid-row: 4;">
+    <div class="numero">31</div>
+    <div class="simbolo">Ga</div>
+    <div class="masa">69.723</div>
+    <div class="nombre">Galio</div>
+  </div>
+
+  <div class="modal fade" id="modalGa" tabindex="-1" aria-labelledby="modalGaLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalGaLabel">Galio (Ga)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 31</p>
+        <p><strong>Masa atómica:</strong> 69.723 u</p>
+        <p><strong>Tipo:</strong> Metal de post-transición</p>
+        <p>El galio es un metal de post-transición que se utiliza en semiconductores y en la fabricación de LEDs. Tiene un punto de fusión bajo y puede derretirse en la mano.</p>
+      </div>
     </div>
+  </div>
+</div>
 
-    <div class="elemento metaloides" style="grid-column: 15; grid-row: 4;">
-      <div class="numero">33</div>
-      <div class="simbolo">As</div>
-      <div class="masa">74.92</div>
-      <div class="nombre">Arsénico</div>
+<div class="elemento metaloides" data-bs-toggle="modal" data-bs-target="#modalGe" style="grid-column: 14; grid-row: 4;">
+    <div class="numero">32</div>
+    <div class="simbolo">Ge</div>
+    <div class="masa">72.630</div>
+    <div class="nombre">Germanio</div>
+  </div>
+
+  <div class="modal fade" id="modalGe" tabindex="-1" aria-labelledby="modalGeLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalGeLabel">Germanio (Ge)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 32</p>
+        <p><strong>Masa atómica:</strong> 72.630 u</p>
+        <p><strong>Tipo:</strong> Metaloide</p>
+        <p>El germanio es un metaloide que se utiliza en semiconductores y en la fabricación de fibra óptica. Tiene propiedades similares al silicio.</p>
+      </div>
     </div>
+  </div>      
+</div>
 
-    <div class="elemento nometales" style="grid-column: 16; grid-row: 4;">
-      <div class="numero">34</div>
-      <div class="simbolo">Se</div>
-      <div class="masa">78.97</div>
-      <div class="nombre">Selenio</div>
+<div class="elemento metaloides" data-bs-toggle="modal" data-bs-target="#modalAs" style="grid-column: 15; grid-row: 4;">
+    <div class="numero">33</div>
+    <div class="simbolo">As</div>
+    <div class="masa">74.922</div>
+    <div class="nombre">Arsénico</div>
+  </div>
+
+  <div class="modal fade" id="modalAs" tabindex="-1" aria-labelledby="modalAsLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalAsLabel">Arsénico (As)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 33</p>
+        <p><strong>Masa atómica:</strong> 74.922 u</p>
+        <p><strong>Tipo:</strong> No metal</p>
+        <p>El arsénico es un no metal que se utiliza en semiconductores y en la fabricación de pesticidas. Es conocido por su toxicidad y se encuentra en minerales como la arsenopirita.</p>
+      </div>
     </div>
+  </div>
+</div>
 
-    <div class="elemento halogenos" style="grid-column: 17; grid-row: 4;">
-      <div class="numero">35</div>
-      <div class="simbolo">Br</div>
-      <div class="masa">79.90</div>
-      <div class="nombre">Bromo</div>
+<div class="elemento nometales" data-bs-toggle="modal" data-bs-target="#modalSe" style="grid-column: 16; grid-row: 4;">
+    <div class="numero">34</div>
+    <div class="simbolo">Se</div>
+    <div class="masa">78.971</div>
+    <div class="nombre">Selenio</div>
+  </div>
+
+  <div class="modal fade" id="modalSe" tabindex="-1" aria-labelledby="modalSeLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalSeLabel">Selenio (Se)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 34</p>
+        <p><strong>Masa atómica:</strong> 78.971 u</p>
+        <p><strong>Tipo:</strong> No metal</p>
+        <p>El selenio es un no metal que se utiliza en la fabricación de semiconductores y en la industria del vidrio. También es un nutriente esencial en pequeñas cantidades para los organismos vivos.</p>
+
+      </div>
     </div>
+  </div>
+</div>
 
-    <div class="elemento gasesnobles" style="grid-column: 18; grid-row: 4;">
-      <div class="numero">36</div>
-      <div class="simbolo">Kr</div>
-      <div class="masa">83.80</div>
-      <div class="nombre">Kriptón</div>
+<div class="elemento halogenos" data-bs-toggle="modal" data-bs-target="#modalBr" style="grid-column: 17; grid-row: 4;">
+    <div class="numero">35</div>
+    <div class="simbolo">Br</div>
+    <div class="masa">79.904</div>
+    <div class="nombre">Bromo</div>
+  </div>
+
+  <div class="modal fade" id="modalBr" tabindex="-1" aria-labelledby="modalBrLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalBrLabel">Bromo (Br)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 35</p>
+        <p><strong>Masa atómica:</strong> 79.904 u</p>
+        <p><strong>Tipo:</strong> No metal</p>
+        <p>El bromo es un no metal líquido a temperatura ambiente, con un color rojo oscuro y un olor fuerte. Se utiliza en productos químicos, retardantes de llama y en la industria farmacéutica.</p>
+      </div>
+    </div>      
+  </div>  
+</div>
+
+<div class="elemento gasesnobles" data-bs-toggle="modal" data-bs-target="#modalKr" style="grid-column: 18; grid-row: 4;">
+    <div class="numero">36</div>
+    <div class="simbolo">Kr</div>
+    <div class="masa">83.798</div>
+    <div class="nombre">Kriptón</div>
+  </div>
+
+  <div class="modal fade" id="modalKr" tabindex="-1" aria-labelledby="modalKrLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalKrLabel">Kriptón (Kr)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 36</p>
+        <p><strong>Masa atómica:</strong> 83.798 u</p>
+        <p><strong>Tipo:</strong> Gas noble</p>
+        <p>El kriptón es un gas noble incoloro e inodoro que se utiliza en iluminación y en láseres. Es poco reactivo y se encuentra en pequeñas cantidades en la atmósfera.</p>
+      </div>
     </div>
+  </div>
+</div>
 
-    <!-- ====== PERIODO 5 ====== -->
-    <div class="elemento alkali" style="grid-column: 1; grid-row: 5;">
-      <div class="numero">37</div>
-      <div class="simbolo">Rb</div>
-      <div class="masa">85.47</div>
-      <div class="nombre">Rubidio</div>
+<div class="elemento alkali" data-bs-toggle="modal" data-bs-target="#modalRb" style="grid-column: 1; grid-row: 5;">
+    <div class="numero">37</div>
+    <div class="simbolo">Rb</div>
+    <div class="masa">85.467</div>
+    <div class="nombre">Rubidio</div>
+  </div>
+
+  <div class="modal fade" id="modalRb" tabindex="-1" aria-labelledby="modalRbLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalRbLabel">Rubidio (Rb)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 37</p>
+        <p><strong>Masa atómica:</strong> 85.467 u</p>
+        <p><strong>Tipo:</strong> Metal alcalino</p>
+        <p>El rubidio es un metal alcalino blando y altamente reactivo. Se utiliza en investigaciones científicas, en relojes atómicos y en la fabricación de dispositivos electrónicos.</p>
+
+      </div>
     </div>
+  </div>
+</div>
 
-    <div class="elemento alcalinoterreos" style="grid-column: 2; grid-row: 5;">
-      <div class="numero">38</div>
-      <div class="simbolo">Sr</div>
-      <div class="masa">87.62</div>
-      <div class="nombre">Estroncio</div>
+<div class="elemento alcalinoterreos" data-bs-toggle="modal" data-bs-target="#modalSr" style="grid-column: 2; grid-row: 5;">
+    <div class="numero">38</div>
+    <div class="simbolo">Sr</div>
+    <div class="masa">87.62</div>
+    <div class="nombre">Estroncio</div>
+  </div>
+
+  <div class="modal fade" id="modalSr" tabindex="-1" aria-labelledby="modalSrLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalSrLabel">Estroncio (Sr)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 38</p>
+        <p><strong>Masa atómica:</strong> 87.62 u</p>
+        <p><strong>Tipo:</strong> Metal alcalinotérreo</p>
+        <p>El estroncio es un metal alcalinotérreo que se utiliza en la fabricación de imanes, en fuegos artificiales y en la producción de aleaciones especiales.</p>
+      </div>
     </div>
+  </div>
+</div>
 
-    <div class="elemento metales" style="grid-column: 3; grid-row: 5;">
-      <div class="numero">39</div>
-      <div class="simbolo">Y</div>
-      <div class="masa">88.91</div>
-      <div class="nombre">Itrio</div>
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalY" style="grid-column: 3; grid-row: 5;">
+    <div class="numero">39</div>
+    <div class="simbolo">Y</div>
+    <div class="masa">88.906</div>
+    <div class="nombre">Itrio</div>
+  </div>
+
+  <div class="modal fade" id="modalY" tabindex="-1" aria-labelledby="modalYLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalYLabel">Itrio (Y)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 39</p>
+        <p><strong>Masa atómica:</strong> 88.906 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El itrio es un metal de transición que se utiliza en la fabricación de superconductores, en la industria electrónica y en aleaciones especiales.</p>
+      </div>
     </div>
+  </div>
+</div>
 
-    <div class="elemento metales" style="grid-column: 4; grid-row: 5;">
-      <div class="numero">40</div>
-      <div class="simbolo">Zr</div>
-      <div class="masa">91.22</div>
-      <div class="nombre">Circonio</div>
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalZr" style="grid-column: 4; grid-row: 5;">
+    <div class="numero">40</div>
+    <div class="simbolo">Zr</div>
+    <div class="masa">91.224</div>
+    <div class="nombre">Circonio</div>
+  </div>
+
+  <div class="modal fade" id="modalZr" tabindex="-1" aria-labelledby="modalZrLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalZrLabel">Circonio (Zr)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 40</p>
+        <p><strong>Masa atómica:</strong> 91.224 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El circonio es un metal de transición resistente a la corrosión que se utiliza en reactores nucleares, en aleaciones y en la fabricación de cerámicas avanzadas.</p>
+      </div>
     </div>
+  </div>
+</div>
 
-    <div class="elemento metales" style="grid-column: 5; grid-row: 5;">
-      <div class="numero">41</div>
-      <div class="simbolo">Nb</div>
-      <div class="masa">92.91</div>
-      <div class="nombre">Niobio</div>
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalNb" style="grid-column: 5; grid-row: 5;">
+    <div class="numero">41</div>
+    <div class="simbolo">Nb</div>
+    <div class="masa">92.906</div>
+    <div class="nombre">Niobio</div>
+  </div>
+
+  <div class="modal fade" id="modalNb" tabindex="-1" aria-labelledby="modalNbLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalNbLabel">Niobio (Nb)</h5>
+
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 41</p>
+        <p><strong>Masa atómica:</strong> 92.906 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El niobio es un metal de transición que se utiliza en la fabricación de aleaciones de alta resistencia, en la industria aeroespacial y en la producción de superconductores.</p>
+      </div>
     </div>
+  </div>
+</div>
 
-    <div class="elemento metales" style="grid-column: 6; grid-row: 5;">
-      <div class="numero">42</div>
-      <div class="simbolo">Mo</div>
-      <div class="masa">95.95</div>
-      <div class="nombre">Molibdeno</div>
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalMo" style="grid-column: 6; grid-row: 5;">
+    <div class="numero">42</div>
+    <div class="simbolo">Mo</div>
+    <div class="masa">95.95</div>
+    <div class="nombre">Molibdeno</div>
+  </div>
+
+  <div class="modal fade" id="modalMo" tabindex="-1" aria-labelledby="modalMoLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalMoLabel">Molibdeno (Mo)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 42</p>
+        <p><strong>Masa atómica:</strong> 95.95 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El molibdeno es un metal de transición que se utiliza en aleaciones de acero para mejorar la resistencia a la corrosión y la dureza. También se emplea en lubricantes y catalizadores.</p>
+      </div>
+    </div>              
+  </div>  
+</div>
+
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalTc" style="grid-column: 7; grid-row: 5;">
+    <div class="numero">43</div>
+    <div class="simbolo">Tc</div>
+    <div class="masa">(98)</div>
+    <div class="nombre">Tecnecio</div>
+  </div>
+
+  <div class="modal fade" id="modalTc" tabindex="-1" aria-labelledby="modalTcLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalTcLabel">Tecnecio (Tc)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 43</p>
+        <p><strong>Masa atómica:</strong> (98) u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El tecnecio es un metal de transición radiactivo que se utiliza en medicina nuclear para diagnósticos por imágenes. No se encuentra de forma natural en la Tierra.</p>
+      </div>
     </div>
+  </div>
+</div>
 
-    <div class="elemento metales" style="grid-column: 7; grid-row: 5;">
-      <div class="numero">43</div>
-      <div class="simbolo">Tc</div>
-      <div class="masa">98</div>
-      <div class="nombre">Tecnecio</div>
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalRu" style="grid-column: 8; grid-row: 5;">
+    <div class="numero">44</div>
+    <div class="simbolo">Ru</div>
+    <div class="masa">101.07</div>
+    <div class="nombre">Rutenio</div>
+  </div>
+
+  <div class="modal fade" id="modalRu" tabindex="-1" aria-labelledby="modalRuLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalRuLabel">Rutenio (Ru)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 44</p>
+        <p><strong>Masa atómica:</strong> 101.07 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El rutenio es un metal de transición raro que se utiliza en aleaciones, en contactos eléctricos y en la industria química como catalizador.</p>
+      </div>
     </div>
+  </div>
+</div>
 
-    <div class="elemento metales" style="grid-column: 8; grid-row: 5;">
-      <div class="numero">44</div>
-      <div class="simbolo">Ru</div>
-      <div class="masa">101.07</div>
-      <div class="nombre">Rutenio</div>
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalRh" style="grid-column: 9; grid-row: 5;">
+    <div class="numero">45</div>
+    <div class="simbolo">Rh</div>
+    <div class="masa">102.91</div>
+    <div class="nombre">Rodio</div>
+  </div>
+
+  <div class="modal fade" id="modalRh" tabindex="-1" aria-labelledby="modalRhLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalRhLabel">Rodio (Rh)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 45</p>
+        <p><strong>Masa atómica:</strong> 102.91 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El rodio es un metal de transición raro y valioso que se utiliza en catalizadores automotrices, en joyería y en recubrimientos reflectantes debido a su alta resistencia a la corrosión.</p>
+      </div>
     </div>
+  </div>
+</div>
 
-    <div class="elemento metales" style="grid-column: 9; grid-row: 5;">
-      <div class="numero">45</div>
-      <div class="simbolo">Rh</div>
-      <div class="masa">102.91</div>
-      <div class="nombre">Rodio</div>
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalPd" style="grid-column: 10; grid-row: 5;">
+    <div class="numero">46</div>
+    <div class="simbolo">Pd</div>
+    <div class="masa">106.42</div>
+    <div class="nombre">Paladio</div>
+  </div>
+
+  <div class="modal fade" id="modalPd" tabindex="-1" aria-labelledby="modalPdLabel" aria-hidden="true">
+  <div class="modal-dialog">    
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalPdLabel">Paladio (Pd)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 46</p>
+        <p><strong>Masa atómica:</strong> 106.42 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El paladio es un metal de transición que se utiliza en catalizadores automotrices, en joyería y en la industria electrónica debido a su alta capacidad de absorción de hidrógeno.</p>
+
+      </div>
     </div>
+  </div>
+</div>
 
-    <div class="elemento metales" style="grid-column: 10; grid-row: 5;">
-      <div class="numero">46</div>
-      <div class="simbolo">Pd</div>
-      <div class="masa">106.42</div>
-      <div class="nombre">Paladio</div>
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalAg" style="grid-column: 11; grid-row: 5;">
+    <div class="numero">47</div>
+    <div class="simbolo">Ag</div>
+    <div class="masa">107.87</div>
+    <div class="nombre">Plata</div>
+  </div>
+
+  <div class="modal fade" id="modalAg" tabindex="-1" aria-labelledby="modalAgLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalAgLabel">Plata (Ag)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 47</p>
+        <p><strong>Masa atómica:</strong> 107.87 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>La plata es un metal de transición que se utiliza en joyería, en la fabricación de monedas y en aplicaciones electrónicas debido a su alta conductividad eléctrica y térmica.</p>
+      </div>
     </div>
+  </div>
+</div>
 
-    <div class="elemento metales" style="grid-column: 11; grid-row: 5;">
-      <div class="numero">47</div>
-      <div class="simbolo">Ag</div>
-      <div class="masa">107.87</div>
-      <div class="nombre">Plata</div>
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalCd" style="grid-column: 12; grid-row: 5;">
+    <div class="numero">48</div>
+    <div class="simbolo">Cd</div>
+    <div class="masa">112.41</div>
+    <div class="nombre">Cadmio</div>
+  </div>
+
+  <div class="modal fade" id="modalCd" tabindex="-1" aria-labelledby="modalCdLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalCdLabel">Cadmio (Cd)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 48</p>
+        <p><strong>Masa atómica:</strong> 112.41 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El cadmio es un metal de transición tóxico que se utiliza en baterías recargables, recubrimientos y pigmentos. Su uso está regulado debido a sus efectos nocivos para la salud y el medio ambiente.</p>
+      </div>
     </div>
+  </div>
+</div>
 
-    <div class="elemento metales" style="grid-column: 12; grid-row: 5;">
-      <div class="numero">48</div>
-      <div class="simbolo">Cd</div>
-      <div class="masa">112.41</div>
-      <div class="nombre">Cadmio</div>
+<div class="elemento otrosmetales" data-bs-toggle="modal" data-bs-target="#modalIn" style="grid-column: 13; grid-row: 5;">
+    <div class="numero">49</div>
+    <div class="simbolo">In</div>
+    <div class="masa">114.82</div>
+    <div class="nombre">Indio</div>
+  </div>
+
+  <div class="modal fade" id="modalIn" tabindex="-1" aria-labelledby="modalInLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalInLabel">Indio (In)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body    ">
+        <p><strong>Número atómico:</strong> 49</p>
+        <p><strong>Masa atómica:</strong> 114.82 u</p>
+        <p><strong>Tipo:</strong> Metal de post-transición</p>
+        <p>El indio es un metal de post-transición que se utiliza en la fabricación de pantallas táctiles, semiconductores y aleaciones de baja fusión.</p>
+      </div>
+    </div>      
+  </div>
+</div>
+
+<div class="elemento otrosmetales" data-bs-toggle="modal" data-bs-target="#modalSn" style="grid-column: 14; grid-row: 5;">
+    <div class="numero">50</div>
+    <div class="simbolo">Sn</div>
+    <div class="masa">118.71</div>
+    <div class="nombre">Estaño</div>
+  </div>
+
+  <div class="modal fade" id="modalSn" tabindex="-1" aria-labelledby="modalSnLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalSnLabel">Estaño (Sn)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 50</p>
+        <p><strong>Masa atómica:</strong> 118.71 u</p>
+        <p><strong>Tipo:</strong> Metal de post-transición</p>
+        <p>El estaño es un metal de post-transición que se utiliza en recubrimientos para proteger otros metales de la corrosión, en aleaciones como el bronce y en la fabricación de soldaduras.</p>
+
+      </div>
     </div>
+  </div>
+</div>
 
-    <div class="elemento otrosmetales" style="grid-column: 13; grid-row: 5;">
-      <div class="numero">49</div>
-      <div class="simbolo">In</div>
-      <div class="masa">114.82</div>
-      <div class="nombre">Indio</div>
+<div class="elemento metaloides" data-bs-toggle="modal" data-bs-target="#modalSb" style="grid-column: 15; grid-row: 5;">
+    <div class="numero">51</div>
+    <div class="simbolo">Sb</div>
+    <div class="masa">121.76</div>
+    <div class="nombre">Antimonio</div>
+  </div>
+
+  <div class="modal fade" id="modalSb" tabindex="-1" aria-labelledby="modalSbLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalSbLabel">Antimonio (Sb)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 51</p>
+        <p><strong>Masa atómica:</strong> 121.76 u</p>
+        <p><strong>Tipo:</strong> Metaloide</p>
+        <p>El antimonio es un metaloide que se utiliza en aleaciones, en la fabricación de semiconductores y en retardantes de llama.</p>
+      </div>
     </div>
+  </div>
+</div>
 
-    <div class="elemento otrosmetales" style="grid-column: 14; grid-row: 5;">
-      <div class="numero">50</div>
-      <div class="simbolo">Sn</div>
-      <div class="masa">118.71</div>
-      <div class="nombre">Estaño</div>
+<div class="elemento metaloides" data-bs-toggle="modal" data-bs-target="#modalTe" style="grid-column: 16; grid-row: 5;">
+    <div class="numero">52</div>
+    <div class="simbolo">Te</div>
+    <div class="masa">127.60</div>
+    <div class="nombre">Telurio</div>
+  </div>
+
+  <div class="modal fade" id="modalTe" tabindex="-1" aria-labelledby="modalTeLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalTeLabel">Telurio (Te)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 52</p>
+        <p><strong>Masa atómica:</strong> 127.60 u</p>
+        <p><strong>Tipo:</strong> Metaloide</p>
+        <p>El telurio es un metaloide que se utiliza en aleaciones, en la fabricación de semiconductores y en la industria del caucho.</p>
+
+      </div>
     </div>
+  </div>
+</div>
 
-    <div class="elemento metaloides" style="grid-column: 15; grid-row: 5;">
-      <div class="numero">51</div>
-      <div class="simbolo">Sb</div>
-      <div class="masa">121.76</div>
-      <div class="nombre">Antimonio</div>
+<div class="elemento halogenos" data-bs-toggle="modal" data-bs-target="#modalI" style="grid-column: 17; grid-row: 5;">
+    <div class="numero">53</div>
+    <div class="simbolo">I</div>
+    <div class="masa">126.90</div>
+    <div class="nombre">Yodo</div>
+  </div>
+
+  <div class="modal fade" id="modalI" tabindex="-1" aria-labelledby="modalILabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalILabel">Yodo (I)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 53</p>
+        <p><strong>Masa atómica:</strong> 126.90 u</p>
+        <p><strong>Tipo:</strong> No metal</p>
+        <p>El yodo es un no metal que se utiliza en desinfectantes, en la fabricación de productos farmacéuticos y en la industria química.</p>
+      </div>
+    </div>    
+  </div>  
+</div>
+
+<div class="elemento gasesnobles" data-bs-toggle="modal" data-bs-target="#modalXe" style="grid-column: 18; grid-row: 5;">
+    <div class="numero">54</div>
+    <div class="simbolo">Xe</div>
+    <div class="masa">131.29</div>
+    <div class="nombre">Xenón</div>
+  </div>
+
+  <div class="modal fade" id="modalXe" tabindex="-1" aria-labelledby="modalXeLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalXeLabel">Xenón (Xe)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 54</p>
+        <p><strong>Masa atómica:</strong> 131.29 u</p>
+        <p><strong>Tipo:</strong> Gas noble</p>
+        <p>El xenón es un gas noble incoloro e inodoro que se utiliza en iluminación, en láseres y en aplicaciones médicas. Es poco reactivo y se encuentra en pequeñas cantidades en la atmósfera.</p>
+
+      </div>
     </div>
+  </div>
+</div>                                  
 
-    <div class="elemento metaloides" style="grid-column: 16; grid-row: 5;">
-      <div class="numero">52</div>
-      <div class="simbolo">Te</div>
-      <div class="masa">127.60</div>
-      <div class="nombre">Telurio</div>
+<div class="elemento alkali" data-bs-toggle="modal" data-bs-target="#modalFr" style="grid-column: 1; grid-row: 6;">
+    <div class="numero">55</div>
+    <div class="simbolo">Cs</div>
+    <div class="masa">132.91</div>
+    <div class="nombre">Cesio</div>
+
+  </div>
+
+  <div class="modal fade" id="modalFr" tabindex="-1" aria-labelledby="modalFrLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalFrLabel">Cesio (Cs)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 55</p>
+        <p><strong>Masa atómica:</strong> 132.91 u</p>
+        <p><strong>Tipo:</strong> Metal alcalino</p>
+        <p>El cesio es un metal alcalino blando y de bajo punto de fusión que se utiliza en relojes atómicos, en la fabricación de lámparas de vacío y en aplicaciones nucleares.</p>
+
+      </div>
     </div>
+  </div>
+</div>
 
-    <div class="elemento halogenos" style="grid-column: 17; grid-row: 5;">
-      <div class="numero">53</div>
-      <div class="simbolo">I</div>
-      <div class="masa">126.90</div>
-      <div class="nombre">Yodo</div>
+<div class="elemento alcalinoterreos  " data-bs-toggle="modal" data-bs-target="#modalBa" style="grid-column: 2; grid-row: 6;">
+    <div class="numero">56</div>
+    <div class="simbolo">Ba</div>
+    <div class="masa">137.33</div>
+    <div class="nombre">Bario</div>
+  </div>
+
+  <div class="modal fade" id="modalBa" tabindex="-1" aria-labelledby="modalBaLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalBaLabel">Bario (Ba)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 56</p>
+        <p><strong>Masa atómica:</strong> 137.33 u</p>
+        <p><strong>Tipo:</strong> Metal alcalinotérreo</p>
+        <p>El bario es un metal alcalinotérreo que se utiliza en la fabricación de fuegos artificiales, en la industria del petróleo y en la producción de aleaciones especiales.</p>
+      </div>
     </div>
+  </div>
+</div>
 
-    <div class="elemento gasesnobles" style="grid-column: 18; grid-row: 5;">
-      <div class="numero">54</div>
-      <div class="simbolo">Xe</div>
-      <div class="masa">131.29</div>
-      <div class="nombre">Xenón</div>
+<div class="modal fade" id="modalBa" tabindex="-1" aria-labelledby="modalBaLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalBaLabel">Bario (Ba)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 56</p>
+        <p><strong>Masa atómica:</strong> 137.33 u</p>
+        <p><strong>Tipo:</strong> Metal alcalinotérreo</p>
+        <p>El bario es un metal alcalinotérreo que se utiliza en la fabricación de fuegos artificiales, en la industria del petróleo y en la producción de aleaciones especiales.</p>
+      </div>
     </div>
+  </div>
+</div>
 
-    <div class="elemento alkali" style="grid-column: 1; grid-row: 6;">
-      <div class="numero">55</div>
-      <div class="simbolo">Cs</div>
-      <div class="masa">132.90543</div>
-      <div class="nombre">Cesio</div>
-      
+<div class="elemento lantanoides" data-bs-toggle="modal" data-bs-target="#modalLa" style="grid-column: 3; grid-row: 6;">
+    <div class="numero">57</div>
+    <div class="simbolo">La</div>
+    <div class="masa">138.91</div>
+    <div class="nombre">Lantano</div>
+  </div>
+
+  <div class="modal fade" id="modalLa" tabindex="-1" aria-labelledby="modalLaLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalLaLabel">Lantano (La)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 57</p>
+        <p><strong>Masa atómica:</strong> 138.91 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El lantano es un metal de transición que se utiliza en la fabricación de lentes, en baterías recargables y en aleaciones especiales.</p>
+
+      </div>
     </div>
+  </div>
+</div>
 
-    <div class="elemento alcalinoterreos" style="grid-column: 2; grid-row: 6;">
-      <div class="numero">56</div>
-      <div class="simbolo">ba</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Bario</div>
-      
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalCe" style="grid-column: 4; grid-row: 6;">
+    <div class="numero">72</div>
+    <div class="simbolo">Hf</div>
+    <div class="masa">178.49</div>
+    <div class="nombre">Hafnio</div>
+  </div>
+
+  <div class="modal fade" id="modalCe" tabindex="-1" aria-labelledby="modalCeLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalCeLabel">Hafnio (Hf)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 72</p>
+        <p><strong>Masa atómica:</strong> 178.49 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El hafnio es un metal de transición que se utiliza en la fabricación de reactores nucleares, en la industria del vidrio y en aleaciones especiales.</p>
+      </div>
     </div>
+  </div>
+</div>
 
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalTa" style="grid-column: 5; grid-row: 6;">
+    <div class="numero">73</div>
+    <div class="masa">180.9479</div>
+    <div class="simbolo">Ta</div>
+    <div class="nombre">Tantalio</div>
+  </div>
 
-    <div class="elemento lantanoides" style="grid-column: 3; grid-row: 6;">
-      <div class="numero">57</div>
-      <div class="simbolo">La</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Lantano</div>
-      
+  <div class="modal fade" id="modalTa" tabindex="-1" aria-labelledby="modalTaLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalTaLabel">Tantalio (Ta)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 73</p>
+        <p><strong>Masa atómica:</strong> 180.9479 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El tantalio es un metal de transición que se utiliza en la fabricación de componentes electrónicos, en la industria médica y en aleaciones especiales.</p>
+      </div>
     </div>
-<div class="elemento metales" style="grid-column: 4; grid-row: 6;">
-      <div class="numero">72</div>
-      <div class="simbolo">Hf</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Hafnio</div>
-      
+  </div>
+</div>
+
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalW" style="grid-column: 6; grid-row: 6;">
+    <div class="numero">74</div>
+    <div class="simbolo">W</div>
+    <div class="masa">183.84</div>
+    <div class="nombre">Wolframio</div>
+  </div>
+
+  <div class="modal fade" id="modalW" tabindex="-1" aria-labelledby="modalWLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalWLabel">Wolframio (W)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 74</p>
+        <p><strong>Masa atómica:</strong> 183.84 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El wolframio es un metal de transición conocido por su alto punto de fusión y dureza. Se utiliza en filamentos de bombillas, herramientas de corte y aleaciones resistentes al calor.</p>
+      </div>
     </div>
-<div class="elemento metales" style="grid-column: 5; grid-row: 6;">
-      <div class="numero">73</div>
-      <div class="simbolo">Ta</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Tantalp</div>
-      
+  </div>
+</div>
+
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalRe" style="grid-column: 7; grid-row: 6;">
+    <div class="numero">75</div>
+    <div class="simbolo">Re</div>
+    <div class="masa">186.21</div>
+    <div class="nombre">Renio</div>
+  </div>
+
+  <div class="modal fade" id="modalRe" tabindex="-1" aria-labelledby="modalReLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalReLabel">Renio (Re)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 75</p>
+        <p><strong>Masa atómica:</strong> 186.21 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El renio es un metal de transición raro y valioso que se utiliza en aleaciones de alta resistencia, en motores de aviones y en catalizadores para la producción de combustibles.</p>
+      </div>
     </div>
-<div class="elemento metales" style="grid-column: 6; grid-row: 6;">
-      <div class="numero">74</div>
-      <div class="simbolo">W</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Wolframio</div>
-      
+  </div>    
+</div>
+
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalOs" style="grid-column: 8; grid-row: 6;">
+    <div class="numero">76</div>
+    <div class="simbolo">Os</div>
+    <div class="masa">190.23</div>
+    <div class="nombre">Osmio</div>
+  </div>
+
+  <div class="modal fade" id="modalOs" tabindex="-1" aria-labelledby="modalOsLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalOsLabel">Osmio (Os)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 76</p>
+        <p><strong>Masa atómica:</strong> 190.23 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El osmio es un metal de transición extremadamente denso y duro que se utiliza en aleaciones especiales, en puntas de plumas estilográficas y en contactos eléctricos.</p>
+      </div>
     </div>
+  </div>
+</div>
 
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalIr" style="grid-column: 9; grid-row: 6;">
+    <div class="numero">77</div>
+    <div class="simbolo">Ir</div>
+    <div class="masa">192.22</div>
+    <div class="nombre">Iridio</div>
+  </div>
 
-    <div class="elemento metales" style="grid-column: 7; grid-row: 6;">
-      <div class="numero">75</div>
-      <div class="simbolo">Re</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Renio</div>
-      
+  <div class="modal fade" id="modalIr" tabindex="-1" aria-labelledby="modalIrLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalIrLabel">Iridio (Ir)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 77</p>
+        <p><strong>Masa atómica:</strong> 192.22 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El iridio es un metal de transición raro y resistente a la corrosión que se utiliza en aleaciones, en contactos eléctricos y en la industria química como catalizador.</p>
+      </div>
     </div>
-    
+  </div>
+</div>
 
-    <div class="elemento metales" style="grid-column: 8; grid-row: 6;">
-      <div class="numero">76</div>
-      <div class="simbolo">Os</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Osnio</div>
-      
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalPt" style="grid-column: 10; grid-row: 6;">
+    <div class="numero">78</div>
+    <div class="simbolo">Pt</div>
+    <div class="masa">195.08</div>
+    <div class="nombre">Platino</div>
+  </div>
+
+  <div class="modal fade" id="modalPt" tabindex="-1" aria-labelledby="modalPtLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalPtLabel">Platino (Pt)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 78</p>
+        <p><strong>Masa atómica:</strong> 195.08 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El platino es un metal de transición valioso que se utiliza en joyería, en catalizadores automotrices y en aplicaciones médicas debido a su resistencia a la corrosión y su estabilidad química.</p>
+      </div>
     </div>
+  </div>
+</div>
 
-    <div class="elemento metales" style="grid-column: 9; grid-row: 6;">
-      <div class="numero">77</div>
-      <div class="simbolo">Ir</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">iridio</div>
-      
+<div  class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalAu" style="grid-column: 11; grid-row: 6;">
+    <div class="numero">79</div>
+    <div class="simbolo">Au</div>
+    <div class="masa">196.97</div>
+    <div class="nombre">Oro</div>
+  </div>
+
+  <div class="modal fade" id="modalAu" tabindex="-1" aria-labelledby="modalAuLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalAuLabel">Oro (Au)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 79</p>
+        <p><strong>Masa atómica:</strong> 196.97 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El oro es un metal de transición precioso que se utiliza en joyería, en la fabricación de monedas y en aplicaciones electrónicas debido a su alta conductividad eléctrica y resistencia a la corrosión.</p>
+      </div>
     </div>
+  </div>
+</div>
 
+<div  class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalHg" style="grid-column: 12; grid-row: 6;">
+    <div class="numero">80</div>
+    <div class="simbolo">Hg</div>
+    <div class="masa">200.59</div>
+    <div class="nombre">Mercurio</div>
+  </div>
 
-<div class="elemento metales" style="grid-column: 10 ; grid-row: 6;">
-      <div class="numero">78</div>
-      <div class="simbolo">Pt</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Platino</div>
-      
+  <div class="modal fade" id="modalHg" tabindex="-1" aria-labelledby="modalHgLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalHgLabel">Mercurio (Hg)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 80</p>
+        <p><strong>Masa atómica:</strong> 200.59 u</p>
+        <p><strong>Tipo:</strong> Metal de transición</p>
+        <p>El mercurio es un metal de transición líquido a temperatura ambiente que se utiliza en termómetros, barómetros y en la industria química. Es tóxico y su uso está regulado.</p>
+
+      </div>
     </div>
+  </div>
+</div>
 
+<div  class="elemento otrosmetales" data-bs-toggle="modal" data-bs-target="#modalTl" style="grid-column: 13; grid-row: 6;">
+    <div class="numero">81</div>
+    <div class="simbolo">Tl</div>
+    <div class="masa">204.38</div>
+    <div class="nombre">Talio</div>
+  </div>
 
-<div class="elemento metales" style="grid-column: 11; grid-row: 6;">
-      <div class="numero">79</div>
-      <div class="simbolo">Au</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Oro</div>
-      
+  <div class="modal fade" id="modalTl" tabindex="-1" aria-labelledby="modalTlLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalTlLabel">Talio (Tl)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 81</p>
+        <p><strong>Masa atómica:</strong> 204.38 u</p>
+        <p><strong>Tipo:</strong> Metal de post-transición</p>
+        <p>El talio es un metal de post-transición tóxico que se utiliza en la fabricación de dispositivos electrónicos, en la industria del vidrio y en la producción de aleaciones especiales.</p>
+      </div>
     </div>
+  </div>
+</div>
 
+<div  class="elemento otrosmetales" data-bs-toggle="modal" data-bs-target="#modalPb" style="grid-column: 14; grid-row: 6;">
+    <div class="numero">82</div>
+    <div class="simbolo">Pb</div>
+    <div class="masa">207.2</div>
+    <div class="nombre">Plomo</div>
+  </div>
 
-<div class="elemento metales" style="grid-column: 12; grid-row: 6;">
-      <div class="numero">80</div>
-      <div class="simbolo">Hg</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Mercurio</div>
-      
+  <div class="modal fade" id="modalPb" tabindex="-1" aria-labelledby="modalPbLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalPbLabel">Plomo (Pb)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 82</p>
+        <p><strong>Masa atómica:</strong> 207.2 u</p>
+        <p><strong>Tipo:</strong> Metal de post-transición</p>
+        <p>El plomo es un metal de post-transición pesado y tóxico que se utiliza en baterías, en la protección contra radiación y en la fabricación de aleaciones especiales. Su uso está regulado debido a sus efectos nocivos para la salud.</p>
+
+      </div>
     </div>
+  </div>
+</div>
 
+<div  class="elemento otrosmetales" data-bs-toggle="modal" data-bs-target="#modalBi" style="grid-column: 15; grid-row: 6;">
+    <div class="numero">83</div>
+    <div class="simbolo">Bi</div>
+    <div class="masa">208.98</div>
+    <div class="nombre">Bismuto</div>
+  </div>
 
-<div class="elemento otrosmetales" style="grid-column: 13; grid-row: 6;">
-      <div class="numero">81</div>
-      <div class="simbolo">Tl</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Talio</div>
-      
+  <div class="modal fade" id="modalBi" tabindex="-1" aria-labelledby="modalBiLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalBiLabel">Bismuto (Bi)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body
+">
+        <p><strong>Número atómico:</strong> 83</p>
+        <p><strong>Masa atómica:</strong> 208.98 u</p>
+        <p><strong>Tipo:</strong> Metal de post-transición</p>
+        <p>El bismuto es un metal de post-transición que se utiliza en aleaciones de baja fusión, en cosméticos y en productos farmacéuticos debido a su baja toxicidad en comparación con otros metales pesados.</p>
+
+      </div>
     </div>
+  </div>
+</div>
 
+<div  class="elemento metaloides" data-bs-toggle="modal" data-bs-target="#modalPo" style="grid-column: 16; grid-row: 6;">
+    <div class="numero">84</div>
+    <div class="simbolo">Po</div>
+    <div class="masa">209</div>
+    <div class="nombre">Polonio</div>
+  </div>
 
-<div class="elemento otrosmetales" style="grid-column: 14; grid-row: 6;">
-      <div class="numero">82</div>
-      <div class="simbolo">Pb</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">plomo</div>
-      
+  <div class="modal fade" id="modalPo" tabindex="-1" aria-labelledby="modalPoLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalPoLabel">Polonio (Po)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 84</p>
+        <p><strong>Masa atómica:</strong> 209 u</p>
+        <p><strong>Tipo:</strong> Metal de post-transición</p>
+        <p>El polonio es un metal radiactivo que se utiliza en dispositivos antielectrostáticos y en investigaciones científicas. Es altamente tóxico y su manejo requiere precauciones especiales.</p>
+
+      </div>
     </div>
+  </div>
+</div>
 
+<div  class="elemento halogenos" data-bs-toggle="modal" data-bs-target="#modalAt" style="grid-column: 17; grid-row: 6;">
+    <div class="numero">85</div>
+    <div class="simbolo">At</div>
+    <div class="masa">210</div>
+    <div class="nombre">Astato</div>
+  </div>
 
-<div class="elemento otrosmetales" style="grid-column: 15; grid-row: 6;">
-      <div class="numero">83</div>
-      <div class="simbolo">Bi</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Bismuto</div>
-      
+  <div class="modal fade" id="modalAt" tabindex="-1" aria-labelledby="modalAtLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalAtLabel">Astato (At)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 85</p>
+        <p><strong>Masa atómica:</strong> 210 u</p>
+        <p><strong>Tipo:</strong> Halógeno</p>
+        <p>El astato es un halógeno radiactivo que se encuentra en trazas en la naturaleza. Debido a su alta radiactividad, tiene aplicaciones limitadas en la investigación científica y médica.</p>
+
+      </div>
     </div>
+  </div>
+</div>
 
+<div  class="elemento gasesnobles" data-bs-toggle="modal" data-bs-target="#modalRn" style="grid-column: 18; grid-row: 6;">
+    <div class="numero">86</div>
+    <div class="simbolo">Rn</div>
+    <div class="masa">222</div>
+    <div class="nombre">Radón</div>
+  </div>
 
-<div class="elemento metaloides" style="grid-column: 16; grid-row: 6;">
-      <div class="numero">84</div>
-      <div class="simbolo">Po</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Polonio</div>
-      
+  <div class="modal fade" id="modalRn" tabindex="-1" aria-labelledby="modalRnLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalRnLabel">Radón (Rn)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 86</p>
+        <p><strong>Masa atómica:</strong> 222 u</p>
+        <p><strong>Tipo:</strong> Gas noble</p>
+        <p>El radón es un gas noble radiactivo que se forma por la descomposición del radio. Se encuentra en el suelo y las rocas, y su acumulación en espacios cerrados puede representar un riesgo para la salud.</p>
+      </div>
     </div>
+  </div>
+</div>
 
+<div class="elemento alkali" data-bs-toggle="modal" data-bs-target="#modalFrancio" style="grid-column: 1; grid-row: 7;">
+    <div class="numero">87</div>
+    <div class="simbolo">Fr</div>
+    <div class="masa">223</div>
+    <div class="nombre">Francio</div>
+  </div>
 
-<div class="elemento halogenos" style="grid-column: 17; grid-row: 6;">
-      <div class="numero">85</div>
-      <div class="simbolo">At</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Astato</div>
-      
+  <div class="modal fade" id="modalFrancio" tabindex="-1" aria-labelledby="modalFrancioLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalFrancioLabel">Francio (Fr)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 87</p>
+        <p><strong>Masa atómica:</strong> 223 u</p>
+        <p><strong>Tipo:</strong> Metal alcalino</p>
+        <p>El francio es un metal alcalino radiactivo extremadamente raro que se produce en pequeñas cantidades en la naturaleza. Debido a su alta radiactividad y corta vida media, tiene aplicaciones limitadas en la investigación científica.</p>
+      </div>
+    </div>    
+  </div>
+</div>
+
+<div class="elemento alcalinoterreos" data-bs-toggle="modal" data-bs-target="#modalRa" style="grid-column: 2; grid-row: 7;">
+    <div class="numero">88</div>
+    <div class="simbolo">Ra</div>
+    <div class="masa">226</div>
+    <div class="nombre">Radio</div>
+  </div>
+
+  <div class="modal fade" id="modalRa" tabindex="-1" aria-labelledby="modalRaLabel" aria-hidden="true">
+  <div class="modal-dialog">    
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalRaLabel">Radio (Ra)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 88</p>
+        <p><strong>Masa atómica:</strong> 226 u</p>
+        <p><strong>Tipo:</strong> Metal alcalinotérreo</p>
+        <p>El radio es un metal alcalinotérreo radiactivo que se encuentra en minerales de uranio. Fue utilizado en el pasado en pinturas luminiscentes y en tratamientos médicos, pero su uso ha disminuido debido a sus riesgos para la salud.</p>
+      </div>
     </div>
+  </div>
+</div>
 
+<div class="elemento actinidos" data-bs-toggle="modal" data-bs-target="#modalAc" style="grid-column: 3; grid-row: 7;">
+    <div class="numero">89</div>
+    <div class="simbolo">Ac</div>
+    <div class="masa">227</div>
+    <div class="nombre">Actinio</div>
+  </div>
 
-<div class="elemento gasesnobles" style="grid-column: 18; grid-row: 6;">
-      <div class="numero">86</div>
-      <div class="simbolo">Rn</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Radoon</div>
-      
+  <div class="modal fade" id="modalAc" tabindex="-1" aria-labelledby="modalAcLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalAcLabel">Actinio (Ac)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 89</p>
+        <p><strong>Masa atómica:</strong> 227 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El actinio es un elemento radiactivo que se encuentra en minerales de uranio y torio. Se utiliza en investigaciones científicas y en la producción de neutrones para reactores nucleares.</p>
+      </div>
     </div>
+  </div>
+</div>
 
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalRf" style="grid-column: 4; grid-row: 7;">
+    <div class="numero">104</div>
+    <div class="simbolo">Rf</div>
+    <div class="masa">267</div>
+    <div class="nombre">Rutherfordio</div>
+  </div>
 
-
-    
-<div class="elemento alkali" style="grid-column: 1; grid-row: 7;">
-      <div class="numero">87</div>
-      <div class="simbolo">Fr</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Fracio</div>
-      
+  <div class="modal fade" id="modalRf" tabindex="-1" aria-labelledby="modalRfLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalRfLabel">Rutherfordio (Rf)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 104</p>
+        <p><strong>Masa atómica:</strong> 267 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El rutherfordio es un elemento sintético y radiactivo que fue nombrado en honor a Ernest Rutherford. Se utiliza principalmente en investigaciones científicas y tiene aplicaciones limitadas debido a su inestabilidad.</p>
+      </div>
     </div>
+  </div>
+</div>
 
-   
-<div class="elemento alcalinoterreos" style="grid-column: 2; grid-row: 7;">
-      <div class="numero">88</div>
-      <div class="simbolo">Ra</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Rario</div>
-      
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalDb" style="grid-column: 5; grid-row: 7;">
+    <div class="numero">105</div>
+    <div class="simbolo">Db</div>
+    <div class="masa">268</div>
+    <div class="nombre">Dubnio</div>
+  </div>
+
+  <div class="modal fade" id="modalDb" tabindex="-1" aria-labelledby="modalDbLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalDbLabel">Dubnio (Db)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 105</p>
+        <p><strong>Masa atómica:</strong> 268 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El dubnio es un elemento sintético y radiactivo que se utiliza principalmente en investigaciones científicas. Fue nombrado en honor a la ciudad de Dubna, Rusia, donde se realizaron importantes investigaciones sobre elementos superpesados.</p> 
+      </div>
     </div>
+  </div>
+</div>
+
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalSg" style="grid-column: 6; grid-row: 7;">
+    <div class="numero">106</div>
+    <div class="simbolo">Sg</div>
+    <div class="masa">269</div>
+    <div class="nombre">Seaborgio</div>
+  </div>
+
+  <div class="modal fade" id="modalSg" tabindex="-1" aria-labelledby="modalSgLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalSgLabel">Seaborgio (Sg)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 106</p>
+        <p><strong>Masa atómica:</strong> 269 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El seaborgio es un elemento sintético y radiactivo que fue nombrado en honor a Glenn T. Seaborg, un destacado químico nuclear. Se utiliza principalmente en investigaciones científicas sobre elementos superpesados.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalBh" style="grid-column: 7; grid-row: 7;">
+    <div class="numero">107</div>
+    <div class="simbolo">Bh</div>
+    <div class="masa">270</div>
+    <div class="nombre">Bohrium</div>
+  </div>
+
+  <div class="modal fade" id="modalBh" tabindex="-1" aria-labelledby="modalBhLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalBhLabel">Bohrium (Bh)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 107</p>
+        <p><strong>Masa atómica:</strong> 270 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El bohrium es un elemento sintético y radiactivo que fue nombrado en honor a Niels Bohr, un destacado físico danés. Se utiliza principalmente en investigaciones científicas sobre elementos superpesados.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalHs" style="grid-column: 8; grid-row: 7;">
+    <div class="numero">108</div>
+    <div class="simbolo">Hs</div>
+    <div class="masa">269</div>
+    <div class="nombre">Hassio</div>
+  </div>
+
+  <div class="modal fade" id="modalHs" tabindex="-1" aria-labelledby="modalHsLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalHsLabel">Hassio (Hs)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 108</p>
+        <p><strong>Masa atómica:</strong> 269 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El hassio es un elemento sintético y radiactivo que fue nombrado en honor al estado de Hesse, Alemania. Se utiliza principalmente en investigaciones científicas sobre elementos superpesados.</p>   
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalMt" style="grid-column: 9; grid-row: 7;">
+    <div class="numero">109</div>
+    <div class="simbolo">Mt</div>
+    <div class="masa">278</div>
+    <div class="nombre">Meitnerio</div>
+  </div>
+
+  <div class="modal fade" id="modalMt" tabindex="-1" aria-labelledby="modalMtLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalMtLabel">Meitnerio (Mt)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 109</p>
+        <p><strong>Masa atómica:</strong> 278 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El meitnerio es un elemento sintético y radiactivo que fue nombrado en honor a Lise Meitner, una destacada física austriaca. Se utiliza principalmente en investigaciones científicas sobre elementos superpesados.</p>
+      </div>
+    </div>
+  </div>
+</div>
 
 
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalDs" style="grid-column: 10; grid-row: 7;">
+    <div class="numero">110</div>
+    <div class="simbolo">Ds</div>
+    <div class="masa">281</div>
+    <div class="nombre">Darmstadtio</div>
+  </div>
 
+  <div class="modal fade" id="modalDs" tabindex="-1" aria-labelledby="modalDsLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalDsLabel">Darmstadtio (Ds)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 110</p>
+        <p><strong>Masa atómica:</strong> 281 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El darmstadtio es un elemento sintético y radiactivo que fue nombrado en honor a la ciudad de Darmstadt, Alemania, donde se realizaron importantes investigaciones sobre elementos superpesados.</p>
+      </div>
+    </div>
+  </div>
+</div>
 
-   
-<div class="elemento Actinidos " style="grid-column: 3; grid-row: 7;">
-      <div class="numero">89</div>
-      <div class="simbolo">Ac</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Actinio</div>
-      
+<div class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalRg" style="grid-column: 11; grid-row: 7;">
+    <div class="numero">111</div>
+    <div class="simbolo">Rg</div>
+    <div class="masa">282</div>
+    <div class="nombre">Rontgenio</div>
+  </div>
+
+  <div class="modal fade" id="modalRg" tabindex="-1" aria-labelledby="modalRgLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalRgLabel">Rontgenio (Rg)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 111</p>
+        <p><strong>Masa atómica:</strong> 282 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El rontgenio es un elemento sintético y radiactivo que fue nombrado en honor a Wilhelm Conrad Röntgen, el descubridor de los rayos X. Se utiliza principalmente en investigaciones científicas sobre elementos superpesados.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div  class="elemento metales" data-bs-toggle="modal" data-bs-target="#modalCn" style="grid-column: 12; grid-row: 7;">
+    <div class="numero">112</div>
+    <div class="simbolo">Cn</div>
+    <div class="masa">285</div>
+    <div class="nombre">Copernicio</div>
+  </div>
+
+  <div class="modal fade" id="modalCn" tabindex="-1" aria-labelledby="modalCnLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalCnLabel">Copernicio (Cn)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 112</p>
+        <p><strong>Masa atómica:</strong> 285 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El copernicio es un elemento sintético y radiactivo que fue nombrado en honor a Nicolás Copérnico, el astrónomo polaco. Se utiliza principalmente en investigaciones científicas sobre elementos superpesados.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div  class="elemento otrosmetales" data-bs-toggle="modal" data-bs-target="#modal" style="grid-column: 13; grid-row: 7;">
+    <div class="numero">113</div>
+    <div class="simbolo">Nh</div>
+    <div class="masa">286</div>
+    <div class="nombre">Nihonio</div>
+  </div>
+
+  <div class="modal fade" id="modalNh" tabindex="-1" aria-labelledby="modalNhLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalNhLabel">Nihonio (Nh)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 113</p>
+        <p><strong>Masa atómica:</strong> 286 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El nihonio es un elemento sintético y radiactivo que fue nombrado en honor a Japón (Nihon en japonés). Se utiliza principalmente en investigaciones científicas sobre elementos superpesados.</p>
+      </div>
     </div>  
+  </div>
+</div>
 
-   
-<div class="elemento metales" style="grid-column: 4; grid-row: 7;">
-      <div class="numero">104</div>
-      <div class="simbolo">Rf</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Rutherfordio</div>
-      
-    </div>  
-   
-<div class="elemento metales" style="grid-column: 5; grid-row: 7;">
-      <div class="numero">105</div>
-      <div class="simbolo">Dd</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Dubnio</div>
-      
-    </div>  
+<div  class="elemento otrosmetales" data-bs-toggle="modal" data-bs-target="#modal" style="grid-column: 14; grid-row: 7;">
+    <div class="numero">114</div>
+    <div class="simbolo">Fl</div>
+    <div class="masa">289</div>
+    <div class="nombre">Flerovio</div>
+  </div>
 
-  <div class="elemento metales" style="grid-column: 6; grid-row: 7;">
-      <div class="numero">106      </div>
-      <div class="simbolo">Sg</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Seaborgio</div>
-      
-    </div>  
-
-
-
-
-     <div class="elemento metales" style="grid-column: 7; grid-row: 7;">
-      <div class="numero">108      </div>
-      <div class="simbolo">Bh</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Bohrio</div>
-      
-    </div>  
-    
-    <div class="elemento metales" style="grid-column: 8; grid-row: 7;">
-      <div class="numero">109   </div>
-      <div class="simbolo">Hs</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Hasio</div>
- 
+  <div class="modal fade" id="modalFl" tabindex="-1" aria-labelledby="modalFlLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalFlLabel">Flerovio (Fl)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 114</p>
+        <p><strong>Masa atómica:</strong> 289 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El flerovio es un elemento sintético y radiactivo que fue nombrado en honor al físico ruso Georgy Flyorov. Se utiliza principalmente en investigaciones científicas sobre elementos superpesados.</p>
+      </div>
     </div>
-    
-    <div class="elemento metales" style="grid-column: 9; grid-row: 7;">
-      <div class="numero">110   </div>
-      <div class="simbolo">Mt</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Meitnerio</div>
- 
+  </div>
+</div>
+
+<div  class="elemento otrosmetales" data-bs-toggle="modal" data-bs-target="#modalMc" style="grid-column: 15; grid-row: 7;">
+    <div class="numero">115</div>
+    <div class="simbolo">Mc</div>
+    <div class="masa">288</div>
+    <div class="nombre">Moscovio</div>
+  </div>
+
+  <div class="modal fade" id="modalMc" tabindex="-1" aria-labelledby="modalMcLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalMcLabel">Moscovio (Mc)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 115</p>
+        <p><strong>Masa atómica:</strong> 288 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El moscovio es un elemento sintético y radiactivo que fue nombrado en honor a la región de Moscú, Rusia. Se utiliza principalmente en investigaciones científicas sobre elementos superpesados.</p>
+
+      </div>
     </div>
+  </div>
+</div>
 
+<div  class="elemento otrosmetales" data-bs-toggle="modal" data-bs-target="#modalLv" style="grid-column: 16; grid-row: 7;">
+    <div class="numero">116</div>
+    <div class="simbolo">Lv</div>
+    <div class="masa">293</div>
+    <div class="nombre">Livermorio</div>
+  </div>
 
-    <div class="elemento metales" style="grid-column: 10; grid-row: 7;">
-      <div class="numero">111   </div>
-      <div class="simbolo">Ds</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">darmstadio</div>
- 
+  <div class="modal fade" id="modalLv" tabindex="-1" aria-labelledby="modalLvLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalLvLabel">Livermorio (Lv)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 116</p>
+        <p><strong>Masa atómica:</strong> 293 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El livermorio es un elemento sintético y radiactivo que fue nombrado en honor al Laboratorio Nacional Lawrence Livermore. Se utiliza principalmente en investigaciones científicas sobre elementos superpesados.</p>
+      </div>
     </div>
+  </div>
+</div>
 
+<div  class="elemento halogenos" data-bs-toggle="modal" data-bs-target="#modalTs" style="grid-column: 17; grid-row: 7;">
+    <div class="numero">117</div>
+    <div class="simbolo">Ts</div>
+    <div class="masa">294</div>
+    <div class="nombre">Tenesino</div>
+  </div>
 
-    
-    
-    <div class="elemento metales" style="grid-column: 11 ; grid-row: 7;">
-      <div class="numero">112   </div>
-      <div class="simbolo">Rg</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Roentgenio</div>
- 
+  <div class="modal fade" id="modalTs" tabindex="-1" aria-labelledby="modalTsLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalTsLabel">Tenesino (Ts)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 117</p>
+        <p><strong>Masa atómica:</strong> 294 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El tenesino es un elemento sintético y radiactivo que fue nombrado en honor al estado de Tennessee, EE. UU. Se utiliza principalmente en investigaciones científicas sobre elementos superpesados.</p>
+
+      </div>
     </div>
+  </div>
+</div>
 
+<div class="elemento gasesnobles" data-bs-toggle="modal" data-bs-target="#modalOg" style="grid-column: 18; grid-row: 7;">
+    <div class="numero">118</div>
+    <div class="simbolo">Og</div>
+    <div class="masa">294</div>
+    <div class="nombre">Oganesón</div>
+  </div>
 
+  <div class="modal fade" id="modalOg" tabindex="-1" aria-labelledby="modalOgLabel" aria-hidden="true">
+  <div class="modal-dialog">      
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalOgLabel">Oganesón (Og)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 118</p>
+        <p><strong>Masa atómica:</strong> 294 u</p>
+        <p><strong>Tipo:</strong> Gas noble</p>
+        <p>El oganesón es un elemento sintético y radiactivo que fue nombrado en honor al físico ruso Yuri Oganessian. Se utiliza principalmente en investigaciones científicas sobre elementos superpesados.</p>}
+      </div>
+    </div>      
+  </div>
+</div>
 
-    <div class="elemento metales" style="grid-column: 12; grid-row: 7;">
-      <div class="numero">113   </div>
-      <div class="simbolo">Cn</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Copernico</div>
- 
+<div class="elemento alkali" data-bs-toggle="modal" data-bs-target="#modalUue" style="grid-column: 1; grid-row: 8;">
+  <div class="numero">119</div>
+  <div class="simbolo">Uue</div>
+  <div class="masa">---</div>
+  <div class="nombre">Ununenio</div>
+</div>
+
+<div class="modal fade" id="modalUue" tabindex="-1" aria-labelledby="modalUueLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalUueLabel">Ununenio (Uue)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 119</p>
+        <p><strong>Masa atómica:</strong> --- u</p>
+        <p><strong>Tipo:</strong> Alcalino</p>
+        <p>El ununenio es un elemento sintético y radiactivo que fue nombrado en honor a su posición en la tabla periódica. Se utiliza principalmente en investigaciones científicas sobre elementos superpesados.</p>
+      </div>
     </div>
+  </div>
+</div>
 
-    <div class="elemento otrosmetales" style="grid-column: 13    ; grid-row: 7;">
-      <div class="numero">113  </div>
-      <div class="simbolo">Nh</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Nihoni</div>
- 
+<div class="elemento alcalinoterreos" data-bs-toggle="modal" data-bs-target="#modalUbn" style="grid-column: 2; grid-row: 8;">
+  <div class="numero">120</div>
+  <div class="simbolo">Ubn</div>
+  <div class="masa">---</div>
+  <div class="nombre">Unbinilio</div> 
+</div>
+<div class="modal fade" id="modalUbn" tabindex="-1" aria-labelledby="modalUbnLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalUbnLabel">Unbinilio (Ubn)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 120</p>
+        <p><strong>Masa atómica:</strong> --- u</p>
+        <p><strong>Tipo:</strong> Alcalinotérreo</p>
+        <p>El unbinilio es un elemento sintético y radiactivo que fue nombrado en honor a su posición en la tabla periódica. Se utiliza principalmente en investigaciones científicas sobre elementos superpesados.</p>
+      </div>
     </div>
+  </div>
+</div>
 
-
-     <div class="elemento otrosmetales" style="grid-column: 14    ; grid-row: 7;">
-      <div class="numero">115 </div>
-      <div class="simbolo">Fl</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Flerovio</div>
- 
+<div class="elemento actinidos" data-bs-toggle="modal" data-bs-target="#modalUbu" style="grid-column: 3; grid-row: 8;">
+  <div class="numero">121</div>
+  <div class="simbolo">Ubu</div>
+  <div class="masa">---</div>
+  <div class="nombre">Unbiunio</div>
+</div>
+<div class="modal fade" id="modalUbu" tabindex="-1" aria-labelledby="modalUbuLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modal UbuLabel">Unbiunio (Ubu)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 121</p>
+        <p><strong>Masa atómica:</strong> --- u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El unbiunio es un elemento sintético y radiactivo que fue nombrado en honor a su posición en la tabla periódica. Se utiliza principalmente en investigaciones científicas sobre elementos superpesados.</p>
+      </div>
     </div>
-
-
-
-     <div class="elemento otrosmetales" style="grid-column: 15    ; grid-row: 7;">
-      <div class="numero">116 </div>
-      <div class="simbolo">Mc</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Moscovio</div>
- 
-    </div>
-
-
-     <div class="elemento otrosmetales" style="grid-column: 16    ; grid-row: 7;">
-      <div class="numero">117 </div>
-      <div class="simbolo">Lv</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Livermorio</div>
- 
-    </div>
+  </div>
+</div>
 
 
 
 
-  <div class="elemento halogenos" style="grid-column: 17  ; grid-row: 7;">
-      <div class="numero">118 </div>
-      <div class="simbolo">Ts</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Teneso</div>
- 
-    </div>
-
-    <div class="elemento gasesnobles" style="grid-column: 18   ; grid-row: 7;">
-      <div class="numero">118 </div>
-      <div class="simbolo">Og</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">oganeson</div>
- 
-    </div>
-
-    <div class="elemento alkali" style="grid-column: 1   ; grid-row: 8;">
-      <div class="numero">118 </div>
-      <div class="simbolo">Uue</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Ununennio</div>
- 
-    </div>
 
 
 
-    
-    <div class="elemento alcalinoterreos" style="grid-column: 2   ; grid-row: 8;">
-      <div class="numero">118 </div>
-      <div class="simbolo">Ubn</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Unbinilio</div>
- 
-    </div>
-
-
-    <div class="elemento Actinidos" style="grid-column: 3   ; grid-row: 8;">
-      <div class="numero">118 </div>
-      <div class="simbolo">Ubu</div>
-      <div class="masa">137.327</div>
-      <div class="nombre">Unbiunio</div>
- 
-    </div>
 
 
 
-<!-- espacio donde van los lantánidos -->
   <div class="espacio"></div><div class="espacio"></div><div class="espacio"></div>
   <div class="espacio"></div><div class="espacio"></div><div class="espacio"></div>
   <div class="espacio"></div><div class="espacio"></div><div class="espacio"></div>
   <div class="espacio"></div><div class="espacio"></div><div class="espacio"></div>
   <div class="espacio"></div><div class="espacio"></div>
-  <div class="espacio"></div><div class="espacio"></div>
-  <div class="espacio"></div><div class="espacio"></div>
-  <div class="espacio"></div><div class="espacio"></div>
 
-    
- 
-
-    
-
-
-  <!-- Cerio -->
-<div class="elemento lantánidos" style="grid-column: 5; grid-row: 9;">
-  <div class="numero">58</div>
-  <div class="simbolo">Ce</div>
-  <div class="masa">140.12</div>
-  <div class="nombre">Cerio</div>
-  <div class="grupo">—</div>
- 
-</div>
-
-<!-- Praseodimio -->
-<div class="elemento lantanoides" style="grid-column: 5; grid-row: 9;">
-  <div class="numero">59</div>
-  <div class="simbolo">Pr</div>
-  <div class="masa">140.91</div>
-  <div class="nombre">Praseodimio</div>
+  <div class="elemento lantanoides" data-bs-toggle="modal" data-bs-target="#modalCerio" style="grid-column: 5; grid-row: 9;">
+    <div class="numero">58</div>
+    <div class="simbolo">Ce</div>
+    <div class="masa">140</div>
+    <div class="nombre">Cerio</div>
+  </div>
   
+  <div class="modal fade" id="modalCerio" tabindex="-1" aria-labelledby="modalCerioLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalCerioLabel">Cerio (Ce)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 58</p>
+        <p><strong>Masa atómica:</strong> 140.12 u</p>
+        <p><strong>Tipo:</strong> Lantanido</p>
+        <p>El cerio es un elemento químico de la tabla periódica que se clasifica como un lantánido. Se utiliza en diversas aplicaciones, incluyendo la fabricación de catalizadores y en la industria de la cerámica.</p>
+      </div>
+    </div>
+  </div>
 </div>
 
-<!-- Neodimio -->
-<div class="elemento halogenos" style="grid-column: 6; grid-row: 9;">
-  <div class="numero">60</div>
-  <div class="simbolo">Nd</div>
-  <div class="masa">144.24</div>
-  <div class="nombre">Neodimio</div>
+<div class="elemento lantanoides" data-bs-toggle="modal" data-bs-target="#modalPr" style="grid-column: 6; grid-row: 9;">
+    <div class="numero">59</div>
+    <div class="simbolo">Pr</div>
+    <div class="masa">141</div>
+    <div class="nombre">Praseodimio</div>
+  </div>
   
+  <div class="modal fade" id="modalPr" tabindex="-1" aria-labelledby="modalPrLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalPrLabel">Praseodimio (Pr)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 59</p>
+        <p><strong>Masa atómica:</strong> 140.91 u</p>
+        <p><strong>Tipo:</strong> Lantánido</p>
+        <p>El praseodimio es un elemento químico de la tabla periódica que se clasifica como un lantánido. Se utiliza en la fabricación de imanes y en la industria de la iluminación.</p>
+      </div>
+    </div>
+  </div>
 </div>
 
-<!-- Prometio -->
-<div class="elemento lantanidos" style="grid-column: 7; grid-row: 9;">
-  <div class="numero">61</div>
-  <div class="simbolo">Pm</div>
-  <div class="masa">145</div>
-  <div class="nombre">Prometio</div>
- 
-</div>
-
-<!-- Samario -->
-<div class="elemento lantanidos" style="grid-column: 8; grid-row: 9;">
-  <div class="numero">62</div>
-  <div class="simbolo">Sm</div>
-  <div class="masa">150.36</div>
-  <div class="nombre">Samario</div>
-</div>
-
-<!-- Europio -->
-<div class="elemento lantanidos" style="grid-column: 9; grid-row: 9;">
-  <div class="numero">63</div>
-  <div class="simbolo">Eu</div>
-  <div class="masa">151.96</div>
-  <div class="nombre">Europio</div>
+<div class="elemento lantanoides" data-bs-toggle="modal" data-bs-target="#modalNd" style="grid-column: 7; grid-row: 9;">
+    <div class="numero">60</div>
+    <div class="simbolo">Nd</div>
+    <div class="masa">144</div>
+    <div class="nombre">Neodimio</div>
+  </div>
   
+  <div class="modal fade" id="modalNd" tabindex="-1" aria-labelledby="modalNdLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalNdLabel">Neodimio (Nd)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 60</p>
+        <p><strong>Masa atómica:</strong> 144.24 u</p>
+        <p><strong>Tipo:</strong> Lantánido</p>
+        <p>El neodimio es un elemento químico de la tabla periódica que se clasifica como un lantánido. Se utiliza en la fabricación de imanes potentes y en la industria de la iluminación.</p>
+      </div>
+    </div>
+  </div>
 </div>
 
-<!-- Gadolinio -->
-<div class="elemento lantanidos" style="grid-column: 10; grid-row: 9;">
-  <div class="numero">64</div>
-  <div class="simbolo">Gd</div>
-  <div class="masa">157.25</div>
-  <div class="nombre">Gadolinio</div>
- 
-</div>
-
-<!-- Terbio -->
-<div class="elemento lantanidos" style="grid-column: 11; grid-row: 9;">
-  <div class="numero">65</div>
-  <div class="simbolo">Tb</div>
-  <div class="masa">158.93</div>
-  <div class="nombre">Terbio</div>
- 
-</div>
-
-<!-- Disprosio -->
-<div class="elemento lantanidos" style="grid-column: 12; grid-row: 9;">
-  <div class="numero">66</div>
-  <div class="simbolo">Dy</div>
-  <div class="masa">162.50</div>
-  <div class="nombre">Disprosio</div>
- 
-</div>
-
-<!-- Holmio -->
-<div class="elemento lantanidos" style="grid-column: 13; grid-row: 9;">
-  <div class="numero">67</div>
-  <div class="simbolo">Ho</div>
-  <div class="masa">164.93</div>
-  <div class="nombre">Holmio</div>
- 
-</div>
-
-<!-- Erbio -->
-<div class="elemento lantanidos" style="grid-column: 14; grid-row: 9;">
-  <div class="numero">68</div>
-  <div class="simbolo">Er</div>
-  <div class="masa">167.26</div>
-  <div class="nombre">Erbio</div>
+<div class="elemento lantanoides" data-bs-toggle="modal" data-bs-target="#modalPm" style="grid-column: 8; grid-row: 9;">
+    <div class="numero">61</div>
+    <div class="simbolo">Pm</div>
+    <div class="masa">145</div>
+    <div class="nombre">Prometio</div>
+  </div>
   
+  <div class="modal fade" id="modalPm" tabindex="-1" aria-labelledby="modalPmLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalPmLabel">Prometio (Pm)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 61</p>
+        <p><strong>Masa atómica:</strong> 145 u</p>
+        <p><strong>Tipo:</strong> Lantánido</p>
+        <p>El prometio es un elemento químico radiactivo de la tabla periódica que se clasifica como un lantánido. Se utiliza en aplicaciones nucleares y en la fabricación de fuentes de luz.</p>
+      </div>
+    </div>
+  </div>
 </div>
 
-<!-- Tulio -->
-<div class="elemento lantanidos" style="grid-column: 15; grid-row: 9;">
-  <div class="numero">69</div>
-  <div class="simbolo">Tm</div>
-  <div class="masa">168.93</div>
-  <div class="nombre">Tulio</div>
+<div class="elemento lantanoides" data-bs-toggle="modal" data-bs-target="#modalSm" style="grid-column: 9; grid-row: 9;">
+    <div class="numero">62</div>
+    <div class="simbolo">Sm</div>
+    <div class="masa">150</div>
+    <div class="nombre">Samario</div>
+  </div>
   
+  <div class="modal fade" id="modalSm" tabindex="-1" aria-labelledby="modalSmLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalSmLabel">Samario (Sm)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 62</p>
+        <p><strong>Masa atómica:</strong> 150.36 u</p>
+        <p><strong>Tipo:</strong> Lantánido</p>
+        <p>El samario es un elemento químico de la tabla periódica que se clasifica como un lantánido. Se utiliza en la fabricación de imanes y en aplicaciones nucleares.</p>
+
+      </div>
+    </div>
+  </div>
 </div>
 
-<!-- Iterbio -->
-<div class="elemento lantanidos" style="grid-column: 16; grid-row: 9;">
-  <div class="numero">70</div>
-  <div class="simbolo">Yb</div>
-  <div class="masa">173.05</div>
-  <div class="nombre">Iterbio</div>
+<div class="elemento lantanoides" data-bs-toggle="modal" data-bs-target="#modalEu" style="grid-column: 10; grid-row: 9;">
+    <div class="numero">63</div>
+    <div class="simbolo">Eu</div>
+    <div class="masa">152</div>
+    <div class="nombre">Europio</div>
+  </div>
   
+  <div class="modal fade" id="modalEu" tabindex="-1" aria-labelledby="modalEuLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalEuLabel">Europio (Eu)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 63</p>
+        <p><strong>Masa atómica:</strong> 151.96 u</p>
+        <p><strong>Tipo:</strong> Lantánido</p>
+        <p>El europio es un elemento químico de la tabla periódica que se clasifica como un lantánido. Se utiliza en la fabricación de fósforos para pantallas y en aplicaciones nucleares.</p>
+      </div>
+    </div>
+  </div>
 </div>
 
-<!-- Lutecio -->
-<div class="elemento lantanidos" style="grid-column: 17; grid-row: 9;">
-  <div class="numero">71</div>
-  <div class="simbolo">Lu</div>
-  <div class="masa">174.97</div>
-  <div class="nombre">Lutecio</div>
- 
-</div>
-<!-- Cerio -->
-<div class="elemento lantanoides" style="grid-column: 5; grid-row: 9;">
-  <div class="numero">58</div>
-  <div class="simbolo">Ce</div>
-  <div class="masa">140.12</div>
-  <div class="nombre">Cerio</div>
-
-</div>
-
-<!-- Praseodimio -->
-<div class="elemento lantanoides" style="grid-column: 6; grid-row: 9;">
-  <div class="numero">59</div>
-  <div class="simbolo">Pr</div>
-  <div class="masa">140.91</div>
-  <div class="nombre">Praseodimio</div>
- 
-</div>
-
-<!-- Neodimio -->
-<div class="elemento lantanoides" style="grid-column: 7 ; grid-row: 9;">
-  <div class="numero">60</div>
-  <div class="simbolo">Nd</div>
-  <div class="masa">144.24</div>
-  <div class="nombre">Neodimio</div>
- 
-</div>
-
-<!-- Prometio -->
-<div class="elemento lantanoides" style="grid-column: 8; grid-row: 9;">
-  <div class="numero">61</div>
-  <div class="simbolo">Pm</div>
-  <div class="masa">145</div>
-  <div class="nombre">Prometio</div>
+<div class="elemento lantanoides" data-bs-toggle="modal" data-bs-target="#modalGd" style="grid-column: 11; grid-row: 9;">
+    <div class="numero">64</div>
+    <div class="simbolo">Gd</div>
+    <div class="masa">157</div>
+    <div class="nombre">Gadolinio</div>
+  </div>
   
+  <div class="modal fade" id="modalGd" tabindex="-1" aria-labelledby="modalGdLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalGdLabel">Gadolinio (Gd)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 64</p>
+        <p><strong>Masa atómica:</strong> 157.25 u</p>
+        <p><strong>Tipo:</strong> Lantánido</p>
+        <p>El gadolinio es un elemento químico de la tabla periódica que se clasifica como un lantánido. Se utiliza en aplicaciones médicas, como agentes de contraste para imágenes por resonancia magnética.</p>
+
+      </div>
+    </div>
+  </div>
 </div>
 
-<!-- Samario -->
-<div class="elemento lantanoides" style="grid-column: 9; grid-row: 9;">
-  <div class="numero">62</div>
-  <div class="simbolo">Sm</div>
-  <div class="masa">150.36</div>
-  <div class="nombre">Samario</div>
+<div class="elemento lantanoides" data-bs-toggle="modal" data-bs-target="#modalTb" style="grid-column: 12; grid-row: 9;">
+    <div class="numero">65</div>
+    <div class="simbolo">Tb</div>
+    <div class="masa">159</div>
+    <div class="nombre">Terbio</div>
+  </div>
   
+  <div class="modal fade" id="modalTb" tabindex="-1" aria-labelledby="modalTbLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalTbLabel">Terbio (Tb)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 65</p>
+        <p><strong>Masa atómica:</strong> 158.93 u</p>
+        <p><strong>Tipo:</strong> Lantánido</p>
+        <p>El terbio es un elemento químico de la tabla periódica que se clasifica como un lantánido. Se utiliza en la fabricación de fósforos para pantallas y en imanes de alta resistencia.</p>
+      </div>
+    </div>
+  </div>
 </div>
 
-<!-- Europio -->
-<div class="elemento lantanoides" style="grid-column: 10; grid-row: 9;">
-  <div class="numero">63</div>
-  <div class="simbolo">Eu</div>
-  <div class="masa">151.96</div>
-  <div class="nombre">Europio</div>
- 
-</div>
-
-<!-- Gadolinio -->
-<div class="elemento lantanoides" style="grid-column: 11; grid-row: 9;">
-  <div class="numero">64</div>
-  <div class="simbolo">Gd</div>
-  <div class="masa">157.25</div>
-  <div class="nombre">Gadolinio</div>
- 
-</div>
-
-<!-- Terbio -->
-<div class="elemento lantanoides" style="grid-column: 12; grid-row: 9;">
-  <div class="numero">65</div>
-  <div class="simbolo">Tb</div>
-  <div class="masa">158.93</div>
-  <div class="nombre">Terbio</div>
- 
-</div>
-
-<!-- Disprosio -->
-<div class="elemento lantanoides" style="grid-column: 13; grid-row: 9;">
-  <div class="numero">66</div>
-  <div class="simbolo">Dy</div>
-  <div class="masa">162.50</div>
-  <div class="nombre">Disprosio</div>
- 
-</div>
-
-<!-- Holmio -->
-<div class="elemento lantanoides" style="grid-column: 14; grid-row: 9;">
-  <div class="numero">67</div>
-  <div class="simbolo">Ho</div>
-  <div class="masa">164.93</div>
-  <div class="nombre">Holmio</div>
-</div>
-
-<!-- Erbio -->
-<div class="elemento lantanoides" style="grid-column: 15; grid-row: 9;">
-  <div class="numero">68</div>
-  <div class="simbolo">Er</div>
-  <div class="masa">167.26</div>
-  <div class="nombre">Erbio</div>
- 
-</div>
-
-<!-- Tulio -->
-<div class="elemento lantanoides" style="grid-column: 16; grid-row: 9;">
-  <div class="numero">69</div>
-  <div class="simbolo">Tm</div>
-  <div class="masa">168.93</div>
-  <div class="nombre">Tulio</div>
- 
-</div>
-
-<!-- Iterbio -->
-<div class="elemento lantanoides" style="grid-column: 17; grid-row: 9;">
-  <div class="numero">70</div>
-  <div class="simbolo">Yb</div>
-  <div class="masa">173.05</div>
-  <div class="nombre">Iterbio</div>
- 
-</div>
-
-<!-- Lutecio -->
-<div class="elemento lantanoides" style="grid-column: 5; grid-row: 10;">
-  <div class="numero">71</div>
-  <div class="simbolo">Lu</div>
-  <div class="masa">174.97</div>
-  <div class="nombre">Lutecio</div>
+<div class="elemento lantanoides" data-bs-toggle="modal" data-bs-target="#modalDy" style="grid-column: 13; grid-row: 9;">
+    <div class="numero">66</div>
+    <div class="simbolo">Dy</div>
+    <div class="masa">162</div>
+    <div class="nombre">Disprosio</div>
+  </div>
   
+  <div class="modal fade" id="modalDy" tabindex="-1" aria-labelledby="modalDyLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalDyLabel">Disprosio (Dy)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 66</p>
+        <p><strong>Masa atómica:</strong> 162.50 u</p>
+        <p><strong>Tipo:</strong> Lantánido</p>
+        <p>El disprosio es un elemento químico de la tabla periódica que se clasifica como un lantánido. Se utiliza en imanes de alta resistencia y en aplicaciones nucleares.</p>
+
+      </div>
+    </div>
+  </div>
 </div>
 
+<div class="elemento lantanoides" data-bs-toggle="modal" data-bs-target="#modalHo" style="grid-column: 14; grid-row: 9;">
+    <div class="numero">67</div>
+    <div class="simbolo">Ho</div>
+    <div class="masa">165</div>
+    <div class="nombre">Holmio</div>
+  </div>
+  
+  <div class="modal fade" id="modalHo" tabindex="-1" aria-labelledby="modalHoLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalHoLabel">Holmio (Ho)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 67</p>
+        <p><strong>Masa atómica:</strong> 164.93 u</p>
+        <p><strong>Tipo:</strong> Lantánido</p>
+        <p>El holmio es un elemento químico de la tabla periódica que se clasifica como un lantánido. Se utiliza en imanes de alta resistencia y en aplicaciones médicas.</p>
 
+      </div>
+    </div>
+  </div>
+</div>
 
+<div class="elemento lantanoides" data-bs-toggle="modal" data-bs-target="#modalEr" style="grid-column: 15; grid-row: 9;">
+    <div class="numero">68</div>
+    <div class="simbolo">Er</div>
+    <div class="masa">167</div>
+    <div class="nombre">Erbio</div>
+  </div>
+  
+  <div class="modal fade" id="modalEr" tabindex="-1" aria-labelledby="modalErLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalErLabel">Erbio (Er)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 68</p>
+        <p><strong>Masa atómica:</strong> 167.26 u</p>
+        <p><strong>Tipo:</strong> Lantánido</p>
+        <p>El erbio es un elemento químico de la tabla periódica que se clasifica como un lantánido. Se utiliza en láseres y en aplicaciones médicas.</p>
 
+      </div>
+    </div>
+  </div>
+</div>
 
+<div class="elemento lantanoides" data-bs-toggle="modal" data-bs-target="#modalTm" style="grid-column: 16; grid-row: 9;">
+    <div class="numero">69</div>
+    <div class="simbolo">Tm</div>
+    <div class="masa">169</div>
+    <div class="nombre">Tulio</div>
+  </div>
+  
+  <div class="modal fade" id="modalTm" tabindex="-1" aria-labelledby="modalTmLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalTmLabel">Tulio (Tm)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 69</p>
+        <p><strong>Masa atómica:</strong> 168.93 u</p>
+        <p><strong>Tipo:</strong> Lantánido</p>
+        <p>El tulio es un elemento químico de la tabla periódica que se clasifica como un lantánido. Se utiliza en láseres y en aplicaciones médicas.</p>
 
+      </div>
+    </div>
+  </div>
+</div>
 
+<div class="elemento lantanoides" data-bs-toggle="modal" data-bs-target="#modalYb" style="grid-column: 17; grid-row: 9;">
+    <div class="numero">70</div>
+    <div class="simbolo">Yb</div>
+    <div class="masa">173</div>
+    <div class="nombre">Iterbio</div>
+  </div>
+  
+  <div class="modal fade" id="modalYb" tabindex="-1" aria-labelledby="modalYbLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalYbLabel">Iterbio (Yb)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 70</p>
+        <p><strong>Masa atómica:</strong> 173.05 u</p>
+        <p><strong>Tipo:</strong> Lantánido</p>
+        <p>El iterbio es un elemento químico de la tabla periódica que se clasifica como un lantánido. Se utiliza en láseres y en aplicaciones médicas.</p>
+      </div>
+    </div>
+  </div>
+</div>
 
-<!-- Torio -->
-<div class="elemento actinidos" style="grid-column: 5; grid-row: 10;">
-      <div class="numero">89</div>
+<div class="elemento lantanoides" data-bs-toggle="modal" data-bs-target="#modalLu" style="grid-column: 18; grid-row: 9;">
+    <div class="numero">71</div>
+    <div class="simbolo">Lu</div>
+    <div class="masa">175</div>
+    <div class="nombre">Lutecio</div>
+  </div>
+  
+  <div class="modal fade" id="modalLu" tabindex="-1" aria-labelledby="modalLuLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalLuLabel">Lutecio (Lu)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 71</p>
+        <p><strong>Masa atómica:</strong> 174.97 u</p>
+        <p><strong>Tipo:</strong> Lantánido</p>
+        <p>El lutecio es un elemento químico de la tabla periódica que se clasifica como un lantánido. Se utiliza en catalizadores y en aplicaciones médicas.</p>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento actinidos" data-bs-toggle="modal" data-bs-target="#modalTh" style="grid-column: 5; grid-row: 10;">
+  <div class="numero">90</div>
   <div class="simbolo">Th</div>
-  <div class="masa">232.04</div>
+  <div class="masa">232</div>
   <div class="nombre">Torio</div>
-  
 </div>
 
-<!-- Protactinio -->
-<div class="elemento actinidos" style="grid-column: 6; grid-row: 10;">
+<div class="modal fade" id="modalTh" tabindex="-1" aria-labelledby="modalThLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalThLabel">Torio (Th)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 90</p>
+        <p><strong>Masa atómica:</strong> 232.04 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El torio es un elemento químico de la tabla periódica que se clasifica como un actínido. Se utiliza en reactores nucleares y en aleaciones especiales.</p>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento actinidos" data-bs-toggle="modal" data-bs-target="#modalPa" style="grid-column: 6; grid-row: 10;">
   <div class="numero">91</div>
   <div class="simbolo">Pa</div>
-  <div class="masa">231.04</div>
+  <div class="masa">231</div>
   <div class="nombre">Protactinio</div>
- 
 </div>
 
-<!-- Uranio -->
-<div class="elemento actinidos" style="grid-column: 7; grid-row: 10;">
+<div class="modal fade" id="modalPa" tabindex="-1" aria-labelledby="modalPaLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalPaLabel">Protactinio (Pa)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 91</p>
+        <p><strong>Masa atómica:</strong> 231.04 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El protactinio es un elemento químico de la tabla periódica que se clasifica como un actínido. Se utiliza en investigación nuclear y en la fabricación de combustibles nucleares.</p>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<div  class="elemento actinidos" data-bs-toggle="modal" data-bs-target="#modalU" style="grid-column: 7; grid-row: 10;">
   <div class="numero">92</div>
   <div class="simbolo">U</div>
-  <div class="masa">238.03</div>
+  <div class="masa">238</div>
   <div class="nombre">Uranio</div>
- 
 </div>
-<!-- Neptunio -->
-<div class="elemento actinidos" style="grid-column: 8; grid-row: 10;">
+
+<div class="modal fade" id="modalU" tabindex="-1" aria-labelledby="modalULabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalULabel">Uranio (U)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 92</p>
+        <p><strong>Masa atómica:</strong> 238.03 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El uranio es un elemento químico de la tabla periódica que se clasifica como un actínido. Se utiliza como combustible en reactores nucleares y en la fabricación de armas nucleares.</p>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento actinidos" data-bs-toggle="modal" data-bs-target="#modalNp" style="grid-column: 8; grid-row: 10;">
   <div class="numero">93</div>
   <div class="simbolo">Np</div>
   <div class="masa">237</div>
   <div class="nombre">Neptunio</div>
- 
+
 </div>
 
-<!-- Plutonio -->
-<div class="elemento actinidos" style="grid-column: 9; grid-row: 10;">
+<div class="modal fade" id="modalNp" tabindex="-1" aria-labelledby="modalNpLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalNpLabel">Neptunio (Np)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 93</p>
+        <p><strong>Masa atómica:</strong> 237.05 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El neptunio es un elemento químico de la tabla periódica que se clasifica como un actínido. Se utiliza en investigación nuclear y en la fabricación de combustibles nucleares.</p>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento actinidos" data-bs-toggle="modal" data-bs-target="#modalPu" style="grid-column: 9; grid-row: 10;">
   <div class="numero">94</div>
   <div class="simbolo">Pu</div>
   <div class="masa">244</div>
   <div class="nombre">Plutonio</div>
-  
+
 </div>
 
-<!-- Americio -->
- <div class="elemento actinidos" style="grid-column: 9; grid-row: 10;">
+<div class="modal fade" id="modalPu" tabindex="-1" aria-labelledby="modalPuLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalPuLabel">Plutonio (Pu)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 94</p>
+        <p><strong>Masa atómica:</strong> 244.06 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El plutonio es un elemento químico de la tabla periódica que se clasifica como un actínido. Se utiliza en reactores nucleares y en la fabricación de armas nucleares.</p>
 
-10  <div class="numero">95</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento actinidos" data-bs-toggle="modal" data-bs-target="#modalAm" style="grid-column: 10; grid-row: 10;">
+  <div class="numero">95</div>
   <div class="simbolo">Am</div>
   <div class="masa">243</div>
   <div class="nombre">Americio</div>
- 
+
 </div>
 
-<!-- Curio -->
-<div class="elemento actinidos" style="grid-column: 10; grid-row: 10;">
+<div class="modal fade" id="modalAm" tabindex="-1" aria-labelledby="modalAmLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalAmLabel">Americio (Am)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 95</p>
+        <p><strong>Masa atómica:</strong> 243.06 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El americio es un elemento químico de la tabla periódica que se clasifica como un actínido. Se utiliza en detectores de humo y en la fabricación de materiales radiactivos.</p>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento actinidos" data-bs-toggle="modal" data-bs-target="#modalCm" style="grid-column: 11; grid-row: 10;">
   <div class="numero">96</div>
   <div class="simbolo">Cm</div>
   <div class="masa">247</div>
   <div class="nombre">Curio</div>
- 
+
 </div>
 
-<!-- Berkelio -->
-<div class="elemento actinidos" style="grid-column: 11; grid-row: 10;">
+<div class="modal fade" id="modalCm" tabindex="-1" aria-labelledby="modalCmLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalCmLabel">Curio (Cm)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 96</p>
+        <p><strong>Masa atómica:</strong> 247.07 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El curio es un elemento químico de la tabla periódica que se clasifica como un actínido. Se utiliza en investigación nuclear y en la fabricación de materiales radiactivos.</p>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento actinidos" data-bs-toggle="modal" data-bs-target="#modalBk" style="grid-column: 12; grid-row: 10;">
   <div class="numero">97</div>
   <div class="simbolo">Bk</div>
   <div class="masa">247</div>
   <div class="nombre">Berkelio</div>
-  
 </div>
-<!-- Californio -->
-<div class="elemento actinidos" style="grid-column: 12; grid-row: 10;">
+<div class="modal fade" id="modalBk" tabindex="-1" aria-labelledby="modalBkLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalBkLabel">Berkelio (Bk)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 97</p>
+        <p><strong>Masa atómica:</strong> 247.07 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El berkelio es un elemento químico de la tabla periódica que se clasifica como un actínido. Se utiliza en investigación científica y en la fabricación de materiales radiactivos.</p>  
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="elemento actinidos" data-bs-toggle="modal" data-bs-target="#modalCf" style="grid-column: 13; grid-row: 10;">
   <div class="numero">98</div>
   <div class="simbolo">Cf</div>
   <div class="masa">251</div>
   <div class="nombre">Californio</div>
- 
+</div>
+<div class="modal fade" id="modalCf" tabindex="-1" aria-labelledby="modalCfLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalCfLabel">Californio (Cf)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 98</p>
+        <p><strong>Masa atómica:</strong> 251.08 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El californio es un elemento químico de la tabla periódica que se clasifica como un actínido. Se utiliza en investigación científica y en la producción de neutrones para diversas aplicaciones.</p> 
+      </div>
+    </div>
+  </div>
 </div>
 
-<!-- Einstenio -->
-<div class="elemento actinidos" style="grid-column: 13; grid-row: 10;">
+<div class="elemento actinidos" data-bs-toggle="modal" data-bs-target="#modalEs" style="grid-column: 14; grid-row: 10;">
   <div class="numero">99</div>
   <div class="simbolo">Es</div>
   <div class="masa">252</div>
   <div class="nombre">Einstenio</div>
- 
+</div>
+<div class="modal fade" id="modalEs" tabindex="-1" aria-labelledby="modalEsLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalEsLabel">Einstenio (Es)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 99</p>
+        <p><strong>Masa atómica:</strong> 252.08 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El einstenio es un elemento químico de la tabla periódica que se clasifica como un actínido. Se utiliza principalmente en investigación científica debido a su alta radiactividad.</p>
+      </div>
+    </div>
+  </div>
 </div>
 
-<!-- Fermio -->
-<div class="elemento actinidos" style="grid-column: 14; grid-row: 10;">
+<div class="elemento actinidos" data-bs-toggle="modal" data-bs-target="#modalFm" style="grid-column: 15; grid-row: 10;">
   <div class="numero">100</div>
   <div class="simbolo">Fm</div>
   <div class="masa">257</div>
-  <div class="nombre">Fermio</div>
- 
+  <div class="nombre">Fermio</div>  
+</div>
+<div class="modal fade" id="modalFm" tabindex="-1" aria-labelledby="modalFmLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalFmLabel">Fermio (Fm)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 100</p>
+        <p><strong>Masa atómica:</strong> 257.10 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El fermio es un elemento químico de la tabla periódica que se clasifica como un actínido. Se utiliza principalmente en investigación científica debido a su alta radiactividad.</p>
+      </div>
+    </div>
+  </div>
 </div>
 
-<!-- Mendelevio -->
-<div class="elemento actinidos" style="grid-column: 15; grid-row: 10;">
+<div class="elemento actinidos" data-bs-toggle="modal" data-bs-target="#modalMd" style="grid-column: 16; grid-row: 10;">
   <div class="numero">101</div>
   <div class="simbolo">Md</div>
   <div class="masa">258</div>
   <div class="nombre">Mendelevio</div>
- 
+</div>
+<div class="modal fade" id="modalMd" tabindex="-1" aria-labelledby="modalMdLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalMdLabel">Mendelevio (Md)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 101</p>
+        <p><strong>Masa atómica:</strong> 258.10 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El mendelevio es un elemento químico de la tabla periódica que se clasifica como un actínido. Se utiliza principalmente en investigación científica debido a su alta radiactividad.</p>
+      </div>
+    </div>
+  </div>
 </div>
 
-<!-- Nobelio -->
-<div class="elemento actinidos" style="grid-column: 16; grid-row: 10;">
+<div class="elemento actinidos" data-bs-toggle="modal" data-bs-target="#modalNo" style="grid-column: 17; grid-row: 10;">
   <div class="numero">102</div>
   <div class="simbolo">No</div>
   <div class="masa">259</div>
   <div class="nombre">Nobelio</div>
-  
+</div>
+<div class="modal fade" id="modalNo" tabindex="-1" aria-labelledby="modalNoLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalNoLabel">Nobelio (No)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 102</p>
+        <p><strong>Masa atómica:</strong> 259.10 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El nobelio es un elemento químico de la tabla periódica que se clasifica como un actínido. Se utiliza principalmente en investigación científica debido a su alta radiactividad.</p>
+      </div>
+    </div>
+  </div>
 </div>
 
-<!-- Lawrencio -->
-<div class="elemento actinidos" style="grid-column: 17; grid-row: 10;">
+<div class="elemento actinidos" data-bs-toggle="modal" data-bs-target="#modalLr" style="grid-column: 18; grid-row: 10;">
   <div class="numero">103</div>
   <div class="simbolo">Lr</div>
   <div class="masa">262</div>
   <div class="nombre">Lawrencio</div>
- 
-
-
-
 </div>
-  
-
-
-
-
-<div class="imagen1" style="grid-column: 6 ; grid-row: 1;">
-<img src="img/1373aa42-c863-4486-bfd3-d8ef37f9bf28.jpg" alt="Imagen del elemento" width="255" height="-70">
-</div>
-
-
-
-
-
-<div class="periodo" style="grid-column: 19; grid-row: 1;">
-<h3>Periodo 1</h3>
-</div>
-<div class="periodo" style="grid-column: 19; grid-row: 2;">
-<h3>Periodo 2</h3>
-</div>
-<div class="periodo" style="grid-column: 19; grid-row: 3;">
-<h3>Periodo 3</h3>
-</div>
-<div class="periodo" style="grid-column: 19; grid-row: 4;">
-<h3>Periodo 4</h3>
-</div>
-<div class="periodo" style="grid-column: 19; grid-row: 5;">
-<h3>Periodo 5</h3>
-</div>
-<div class="periodo" style="grid-column: 19; grid-row: 6;">
-<h3>Periodo 6</h3>
-</div>
-<div class="periodo" style="grid-column: 19; grid-row: 7;">
-<h3>Periodo 7</h3>
-</div>
-
-<div class="grupo1" style="grid-column: 1; grid-row: 1;">
-<h3>Grupo 1</h3>
-</div>
-
-<div class="grupo" style="grid-column: 2; grid-row: 1;">
-<h3>Grupo 2</h3>
-</div>
-
-<div class="grupo" style="grid-column: 3; grid-row: 3;"> <h3>Grupo 3</h3></div>
-<div class="grupo" style="grid-column: 4; grid-row: 3;"> <h3>Grupo 4</h3></div>
-<div class="grupo" style="grid-column: 5; grid-row: 3;"> <h3>Grupo 5</h3></div>
-<div class="grupo" style="grid-column: 6; grid-row: 3;"> <h3>Grupo 6</h3></div>
-<div class="grupo" style="grid-column: 7; grid-row: 3;"> <h3>Grupo 7</h3></div>
-<div class="grupo" style="grid-column: 8; grid-row: 3;"> <h3>Grupo 8</h3></div>
-<div class="grupo" style="grid-column: 9; grid-row: 3;"> <h3>Grupo 9</h3></div>
-<div class="grupo" style="grid-column: 10; grid-row: 3;"> <h3>Grupo 10</h3></div>
-<div class="grupo" style="grid-column: 11; grid-row: 3;"> <h3>Grupo 11</h3></div>
-<div class="grupo" style="grid-column: 12; grid-row: 3;"> <h3>Grupo 12</h3></div>
-<div class="grupo" style="grid-column: 13; grid-row: 1;"> <h3>Grupo 13</h3></div>
-<div class="grupo" style="grid-column: 14; grid-row: 1;"> <h3>Grupo 14</h3></div>
-<div class="grupo" style="grid-column: 15; grid-row: 1;"> <h3>Grupo 15</h3></div>
-<div class="grupo" style="grid-column: 16; grid-row: 1;"> <h3>Grupo 16</h3></div>
-<div class="grupo" style="grid-column: 17; grid-row: 1;"> <h3>Grupo 17</h3></div>
-<div class="grupo1" style="grid-column: 18; grid-row:1 ;"> <h3>Grupo 18</h3></div>
-
-
-
-
+<div class="modal fade" id="modalLr" tabindex="-1" aria-labelledby="modalLrLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="modalLrLabel">Lawrencio (Lr)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Número atómico:</strong> 103</p>
+        <p><strong>Masa atómica:</strong> 262.11 u</p>
+        <p><strong>Tipo:</strong> Actínido</p>
+        <p>El lawrencio es un elemento químico de la tabla periódica que se clasifica como un actínido. Se utiliza principalmente en investigación científica debido a su alta radiactividad.</p> 
+      </div>
+    </div>
   </div>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+
+
 </body>
 </html>
+
